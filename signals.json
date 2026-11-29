@@ -1,87 +1,87 @@
 {
-  "updated_utc": "2026-11-29T17:38:58+00:00",
-  "updated_th": "30 พ.ย. 2569, 00:38 น.",
+  "updated_utc": "2026-11-29T23:56:52+00:00",
+  "updated_th": "30 พ.ย. 2569, 06:56 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 8,
-      "price": 59957.39,
+      "confidence": 0,
+      "price": 60013.83,
       "tp": null,
       "sl": null,
-      "rsi": 59.1,
-      "adx": 28.1,
+      "rsi": 54.8,
+      "adx": 25.2,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 28 เทรนด์แข็ง",
-        "RSI 59"
+        "ADX 25 เทรนด์แข็ง",
+        "RSI 55"
       ],
       "ai": {
-        "score": -0.55,
+        "score": -0.6,
         "label": "bearish",
-        "reason": "ข่าวลบหนัก ทั้ง death cross และฟอง FTX"
+        "reason": "ข่าวลบหนัก หวั่น death cross ปลาวาฬขาย"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
-      "confidence": 0,
-      "price": 1654.81,
+      "confidence": 18,
+      "price": 1655.91,
       "tp": null,
       "sl": null,
-      "rsi": 53.5,
-      "adx": 26.1,
+      "rsi": 52.1,
+      "adx": 21.9,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 26 เทรนด์แข็ง",
-        "RSI 54"
+        "ADX 22 เริ่มมีเทรนด์",
+        "RSI 52"
       ],
       "ai": {
-        "score": -0.35,
+        "score": -0.5,
         "label": "bearish",
-        "reason": "ETF ไหลออก วาฬเทขาย กดดันราคา"
+        "reason": "ETF ไหลออก ปลาวาฬถอน stake กดดันราคา"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 31,
-      "price": 159.58,
+      "confidence": 16,
+      "price": 159.57,
       "tp": null,
       "sl": null,
-      "rsi": 53.0,
-      "adx": 18.9,
+      "rsi": 52.7,
+      "adx": 19.3,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "ADX 19 ไซด์เวย์",
         "RSI 53"
       ],
       "ai": {
-        "score": 0.25,
+        "score": 0.2,
         "label": "neutral",
-        "reason": "ข่าวผสม เงินเยนอ่อนแต่ยังติดแนวต้าน"
+        "reason": "ข่าวผสม เงินเยนอ่อนแต่ตลาดไร้ทิศทาง"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "LONG",
-      "confidence": 73,
-      "price": 3659.64,
-      "tp": 3662.91,
-      "sl": 3657.68,
-      "rsi": 79.8,
-      "adx": 29.2,
+      "confidence": 82,
+      "price": 3691.0,
+      "tp": 3705.05,
+      "sl": 3682.56,
+      "rsi": 88.6,
+      "adx": 32.8,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 29 เทรนด์แข็ง",
-        "RSI 80"
+        "ADX 33 เทรนด์แข็ง",
+        "RSI 89"
       ],
       "ai": {
-        "score": 0.05,
-        "label": "neutral",
-        "reason": "ข่าวผสม ทองฟื้นแต่ยังติดต้าน"
+        "score": -0.3,
+        "label": "bearish",
+        "reason": "หลุดแนวโน้มขาขึ้น สัญญาณกลับตัวยังไม่ยืนยัน"
       }
     }
   ]
