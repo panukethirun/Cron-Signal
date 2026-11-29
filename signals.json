@@ -1,89 +1,89 @@
 {
-  "updated_utc": "2026-11-28T18:47:54+00:00",
-  "updated_th": "29 พ.ย. 2569, 01:47 น.",
+  "updated_utc": "2026-11-29T00:25:18+00:00",
+  "updated_th": "29 พ.ย. 2569, 07:25 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "SHORT",
-      "confidence": 75,
-      "price": 59480.19,
-      "tp": 58596.81,
-      "sl": 60010.22,
-      "rsi": 42.9,
-      "adx": 38.4,
+      "confidence": 73,
+      "price": 59189.99,
+      "tp": 58462.32,
+      "sl": 59626.59,
+      "rsi": 37.7,
+      "adx": 37.8,
       "reasons": [
         "เทรนด์ขาลง",
         "เทรนด์ใหญ่หนุน",
         "ADX 38 เทรนด์แข็ง",
-        "RSI 43"
+        "RSI 38"
       ],
       "ai": {
-        "score": -0.55,
+        "score": -0.7,
         "label": "bearish",
-        "reason": "ข่าวลบหนัก ทั้ง death cross แรงขายและ liquidation"
+        "reason": "ข่าวลบหนัก ถูกบังคับขายและ death cross"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "SHORT",
       "confidence": 78,
-      "price": 1648.78,
-      "tp": 1619.67,
-      "sl": 1666.24,
-      "rsi": 40.0,
-      "adx": 40.0,
+      "price": 1640.47,
+      "tp": 1615.77,
+      "sl": 1655.29,
+      "rsi": 35.6,
+      "adx": 40.3,
       "reasons": [
         "เทรนด์ขาลง",
         "เทรนด์ใหญ่หนุน",
         "ADX 40 เทรนด์แข็ง",
-        "RSI 40"
+        "RSI 36"
       ],
       "ai": {
-        "score": -0.4,
+        "score": -0.6,
         "label": "bearish",
-        "reason": "แรงขายและ WLFI ขาดทุนกดดัน แม้มีข่าวอัปเกรด"
+        "reason": "ETF ไหลออก ราคาร่วง ข่าวลบ"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "LONG",
-      "confidence": 50,
+      "confidence": 41,
       "price": 159.56,
-      "tp": 159.71,
-      "sl": 159.47,
-      "rsi": 56.5,
-      "adx": 26.0,
+      "tp": 159.69,
+      "sl": 159.48,
+      "rsi": 54.0,
+      "adx": 24.6,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 26 เทรนด์แข็ง",
-        "RSI 56"
+        "ADX 25 เริ่มมีเทรนด์",
+        "RSI 54"
       ],
       "ai": {
-        "score": 0.15,
+        "score": 0.1,
         "label": "neutral",
-        "reason": "ข่าวผสม สัญญาณ sideways ใกล้แนวต้าน 160"
+        "reason": "ข่าวผสม ญี่ปุ่นแทรกแซง เสี่ยงผันผวน"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 37,
+      "confidence": 36,
       "price": 3654.49,
       "tp": null,
       "sl": null,
       "rsi": 60.4,
-      "adx": 19.3,
+      "adx": 18.7,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "ADX 19 ไซด์เวย์",
         "RSI 60"
       ],
       "ai": {
-        "score": -0.1,
+        "score": 0.2,
         "label": "neutral",
-        "reason": "ข่าวผสม จุดต่ำสุดรอบ 15 เดือน แต่เริ่มฟื้น"
+        "reason": "ข่าวผสม ดีดกลับแต่ยังอ่อน"
       }
     }
   ]
