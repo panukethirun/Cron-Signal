@@ -1,87 +1,88 @@
 {
-  "updated_utc": "2026-11-30T07:53:27+00:00",
-  "updated_th": "30 พ.ย. 2569, 14:53 น.",
+  "updated_utc": "2026-11-30T21:11:19+00:00",
+  "updated_th": "1 ธ.ค. 2569, 04:11 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
-      "signal": "NEUTRAL",
-      "confidence": 6,
-      "price": 59665.1,
-      "tp": null,
-      "sl": null,
-      "rsi": 46.6,
-      "adx": 21.3,
+      "signal": "SHORT",
+      "confidence": 59,
+      "price": 58818.1,
+      "tp": 57427.44,
+      "sl": 59652.49,
+      "rsi": 43.8,
+      "adx": 23.6,
       "reasons": [
-        "เทรนด์ขาขึ้น",
-        "ADX 21 เริ่มมีเทรนด์",
-        "RSI 47"
+        "เทรนด์ขาลง",
+        "เทรนด์ใหญ่หนุน",
+        "ADX 24 เริ่มมีเทรนด์",
+        "RSI 44"
       ],
       "ai": {
-        "score": 0.1,
-        "label": "neutral",
-        "reason": "ข่าวผสม ทั้งลบและบวก ราคาแกว่งไม่ชัด"
+        "score": -0.6,
+        "label": "bearish",
+        "reason": "ข่าวลบหนัก FTX Moment, MSTR ออกจากดัชนี, พฤศจิกาแย่สุด"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
-      "confidence": 17,
-      "price": 1664.5,
+      "confidence": 37,
+      "price": 1641.86,
       "tp": null,
       "sl": null,
-      "rsi": 52.5,
-      "adx": 14.9,
+      "rsi": 47.4,
+      "adx": 16.8,
       "reasons": [
-        "เทรนด์ขาขึ้น",
-        "ADX 15 ไซด์เวย์",
-        "RSI 52"
+        "เทรนด์ขาลง",
+        "ADX 17 ไซด์เวย์",
+        "RSI 47"
       ],
       "ai": {
-        "score": -0.1,
-        "label": "neutral",
-        "reason": "ETF ไหลออกกดดัน แต่ฟื้นตัวเปราะบาง ข่าวก้ำกึ่ง"
+        "score": -0.6,
+        "label": "bearish",
+        "reason": "ETF ไหลออกหนัก เสี่ยงหลุด 1.5K"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 44,
-      "price": 159.65,
+      "confidence": 15,
+      "price": 159.61,
       "tp": null,
       "sl": null,
-      "rsi": 59.5,
-      "adx": 17.7,
+      "rsi": 50.1,
+      "adx": 17.9,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "ADX 18 ไซด์เวย์",
-        "RSI 60"
+        "RSI 50"
       ],
       "ai": {
         "score": -0.2,
-        "label": "bearish",
-        "reason": "ญี่ปุ่นแทรกแซงเยน เสี่ยงดอลลาร์อ่อนลง"
+        "label": "neutral",
+        "reason": "เยนแข็งจาก Ueda แต่ดอกเบี้ยสหรัฐยังหนุน"
       }
     },
     {
       "symbol": "XAU/USD",
-      "signal": "LONG",
-      "confidence": 60,
-      "price": 3656.27,
-      "tp": 3686.62,
-      "sl": 3638.06,
-      "rsi": 46.2,
-      "adx": 35.9,
+      "signal": "SHORT",
+      "confidence": 48,
+      "price": 3627.75,
+      "tp": 3591.95,
+      "sl": 3649.23,
+      "rsi": 40.0,
+      "adx": 34.6,
       "reasons": [
-        "เทรนด์ขาขึ้น",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 36 เทรนด์แข็ง",
-        "RSI 46"
+        "เทรนด์ขาลง",
+        "สวนเทรนด์ใหญ่",
+        "ADX 35 เทรนด์แข็ง",
+        "RSI 40"
       ],
       "ai": {
-        "score": 0.1,
+        "score": -0.2,
         "label": "neutral",
-        "reason": "ทองฟื้นแต่ยังใต้แรงกดดัน ข่าวผสม"
+        "reason": "ยังแนวโน้มขาลง แต่มีสัญญาณรีบาวด์"
       }
     }
   ]
