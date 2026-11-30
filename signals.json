@@ -1,87 +1,87 @@
 {
-  "updated_utc": "2026-11-29T23:56:52+00:00",
-  "updated_th": "30 พ.ย. 2569, 06:56 น.",
+  "updated_utc": "2026-11-30T07:53:27+00:00",
+  "updated_th": "30 พ.ย. 2569, 14:53 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 0,
-      "price": 60013.83,
+      "confidence": 6,
+      "price": 59665.1,
       "tp": null,
       "sl": null,
-      "rsi": 54.8,
-      "adx": 25.2,
+      "rsi": 46.6,
+      "adx": 21.3,
       "reasons": [
-        "เทรนด์ขาลง",
-        "ADX 25 เทรนด์แข็ง",
-        "RSI 55"
+        "เทรนด์ขาขึ้น",
+        "ADX 21 เริ่มมีเทรนด์",
+        "RSI 47"
       ],
       "ai": {
-        "score": -0.6,
-        "label": "bearish",
-        "reason": "ข่าวลบหนัก หวั่น death cross ปลาวาฬขาย"
+        "score": 0.1,
+        "label": "neutral",
+        "reason": "ข่าวผสม ทั้งลบและบวก ราคาแกว่งไม่ชัด"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
-      "confidence": 18,
-      "price": 1655.91,
+      "confidence": 17,
+      "price": 1664.5,
       "tp": null,
       "sl": null,
-      "rsi": 52.1,
-      "adx": 21.9,
+      "rsi": 52.5,
+      "adx": 14.9,
       "reasons": [
-        "เทรนด์ขาลง",
-        "ADX 22 เริ่มมีเทรนด์",
+        "เทรนด์ขาขึ้น",
+        "ADX 15 ไซด์เวย์",
         "RSI 52"
       ],
       "ai": {
-        "score": -0.5,
-        "label": "bearish",
-        "reason": "ETF ไหลออก ปลาวาฬถอน stake กดดันราคา"
+        "score": -0.1,
+        "label": "neutral",
+        "reason": "ETF ไหลออกกดดัน แต่ฟื้นตัวเปราะบาง ข่าวก้ำกึ่ง"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 16,
-      "price": 159.57,
+      "confidence": 44,
+      "price": 159.65,
       "tp": null,
       "sl": null,
-      "rsi": 52.7,
-      "adx": 19.3,
+      "rsi": 59.5,
+      "adx": 17.7,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 19 ไซด์เวย์",
-        "RSI 53"
+        "ADX 18 ไซด์เวย์",
+        "RSI 60"
       ],
       "ai": {
-        "score": 0.2,
-        "label": "neutral",
-        "reason": "ข่าวผสม เงินเยนอ่อนแต่ตลาดไร้ทิศทาง"
+        "score": -0.2,
+        "label": "bearish",
+        "reason": "ญี่ปุ่นแทรกแซงเยน เสี่ยงดอลลาร์อ่อนลง"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "LONG",
-      "confidence": 82,
-      "price": 3691.0,
-      "tp": 3705.05,
-      "sl": 3682.56,
-      "rsi": 88.6,
-      "adx": 32.8,
+      "confidence": 60,
+      "price": 3656.27,
+      "tp": 3686.62,
+      "sl": 3638.06,
+      "rsi": 46.2,
+      "adx": 35.9,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 33 เทรนด์แข็ง",
-        "RSI 89"
+        "ADX 36 เทรนด์แข็ง",
+        "RSI 46"
       ],
       "ai": {
-        "score": -0.3,
-        "label": "bearish",
-        "reason": "หลุดแนวโน้มขาขึ้น สัญญาณกลับตัวยังไม่ยืนยัน"
+        "score": 0.1,
+        "label": "neutral",
+        "reason": "ทองฟื้นแต่ยังใต้แรงกดดัน ข่าวผสม"
       }
     }
   ]
