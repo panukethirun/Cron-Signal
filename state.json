@@ -1,6 +1,6 @@
 {
-  "BTC": "SHORT",
-  "ETH": "NEUTRAL",
+  "BTC": "LONG",
+  "ETH": "LONG",
   "USDJPY": "NEUTRAL",
-  "XAU": "SHORT"
+  "XAU": "NEUTRAL"
 }
