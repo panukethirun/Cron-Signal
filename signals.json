@@ -1,88 +1,88 @@
 {
-  "updated_utc": "2026-12-04T07:44:18+00:00",
-  "updated_th": "4 ธ.ค. 2569, 14:44 น.",
+  "updated_utc": "2026-12-04T16:51:15+00:00",
+  "updated_th": "4 ธ.ค. 2569, 23:51 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "SHORT",
-      "confidence": 69,
-      "price": 51331.78,
-      "tp": 48610.77,
-      "sl": 52964.38,
-      "rsi": 33.0,
-      "adx": 35.7,
+      "confidence": 53,
+      "price": 50800.0,
+      "tp": 47985.07,
+      "sl": 52488.96,
+      "rsi": 37.6,
+      "adx": 27.3,
       "reasons": [
         "เทรนด์ขาลง",
         "เทรนด์ใหญ่หนุน",
-        "ADX 36 เทรนด์แข็ง",
-        "RSI 33"
+        "ADX 27 เทรนด์แข็ง",
+        "RSI 38"
       ],
       "ai": {
-        "score": -0.5,
+        "score": -0.6,
         "label": "bearish",
-        "reason": "ข่าวลบหนัก ราคาร่วงถึงจุด realized price"
+        "reason": "ข่าวลบหนัก มูลค่าดิ่ง แรงขายกดดันต่อ"
       }
     },
     {
       "symbol": "ETH/USD",
-      "signal": "SHORT",
-      "confidence": 56,
-      "price": 1551.47,
-      "tp": 1481.39,
-      "sl": 1593.52,
-      "rsi": 38.6,
-      "adx": 22.2,
+      "signal": "NEUTRAL",
+      "confidence": 32,
+      "price": 1558.1,
+      "tp": null,
+      "sl": null,
+      "rsi": 42.7,
+      "adx": 16.3,
       "reasons": [
         "เทรนด์ขาลง",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 22 เริ่มมีเทรนด์",
-        "RSI 39"
+        "ADX 16 ไซด์เวย์",
+        "RSI 43"
       ],
       "ai": {
-        "score": -0.3,
+        "score": -0.6,
         "label": "bearish",
-        "reason": "ร่วงหนักจากความกังวลควอนตัม ฟื้นตัวเปราะบาง"
+        "reason": "ราคาดิ่ง ETF ไหลออก แนวโน้มอ่อนแอ"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 19,
-      "price": 160.94,
+      "confidence": 5,
+      "price": 160.6,
       "tp": null,
       "sl": null,
-      "rsi": 55.0,
-      "adx": 11.2,
+      "rsi": 41.9,
+      "adx": 16.5,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 11 ไซด์เวย์",
-        "RSI 55"
+        "ADX 17 ไซด์เวย์",
+        "RSI 42"
       ],
       "ai": {
-        "score": 0.2,
-        "label": "neutral",
-        "reason": "ข่าวผสม จับตาการแทรกแซงและตัวเลขจ้างงาน"
+        "score": 0.5,
+        "label": "bullish",
+        "reason": "เยนอ่อน ทะลุ 160 ดอลลาร์แข็งค่า"
       }
     },
     {
       "symbol": "XAU/USD",
-      "signal": "NEUTRAL",
-      "confidence": 8,
-      "price": 3637.35,
-      "tp": null,
-      "sl": null,
-      "rsi": 31.5,
-      "adx": 30.3,
+      "signal": "LONG",
+      "confidence": 72,
+      "price": 3760.25,
+      "tp": 3820.1,
+      "sl": 3724.34,
+      "rsi": 66.8,
+      "adx": 28.9,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 30 เทรนด์แข็ง",
-        "RSI 31"
+        "เทรนด์ใหญ่หนุน",
+        "ADX 29 เทรนด์แข็ง",
+        "RSI 67"
       ],
       "ai": {
-        "score": 0.1,
+        "score": 0.2,
         "label": "neutral",
-        "reason": "ข่าวผสม รอข้อมูลเศรษฐกิจสหรัฐฯ ทิศทางไม่ชัด"
+        "reason": "ข่าวผสม เด้งหลัง NFP แต่ยังกดดัน"
       }
     }
   ]
