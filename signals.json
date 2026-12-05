@@ -1,89 +1,89 @@
 {
-  "updated_utc": "2026-12-04T23:45:58+00:00",
-  "updated_th": "5 ธ.ค. 2569, 06:45 น.",
+  "updated_utc": "2026-12-05T07:25:10+00:00",
+  "updated_th": "5 ธ.ค. 2569, 14:25 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "SHORT",
-      "confidence": 90,
-      "price": 45844.2,
-      "tp": 41988.23,
-      "sl": 48157.78,
-      "rsi": 19.0,
-      "adx": 36.1,
+      "confidence": 100,
+      "price": 45082.96,
+      "tp": 41656.18,
+      "sl": 47139.03,
+      "rsi": 31.5,
+      "adx": 49.2,
       "reasons": [
         "เทรนด์ขาลง",
         "เทรนด์ใหญ่หนุน",
-        "ADX 36 เทรนด์แข็ง",
-        "RSI 19"
+        "ADX 49 เทรนด์แข็ง",
+        "RSI 31"
       ],
       "ai": {
         "score": -0.85,
         "label": "bearish",
-        "reason": "ข่าวร่วงหนัก ทะลุ 50,000 เป้าถูกหั่น"
+        "reason": "ข่าวลบหนัก ราคาดิ่งต่ำกว่า 43,000-50,000"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "SHORT",
-      "confidence": 63,
-      "price": 1428.7,
-      "tp": 1314.52,
-      "sl": 1497.21,
-      "rsi": 25.4,
-      "adx": 25.3,
+      "confidence": 100,
+      "price": 1412.6,
+      "tp": 1318.49,
+      "sl": 1469.06,
+      "rsi": 33.3,
+      "adx": 43.4,
       "reasons": [
         "เทรนด์ขาลง",
         "เทรนด์ใหญ่หนุน",
-        "ADX 25 เทรนด์แข็ง",
-        "RSI 25"
+        "ADX 43 เทรนด์แข็ง",
+        "RSI 33"
       ],
       "ai": {
-        "score": -0.75,
+        "score": -0.6,
         "label": "bearish",
-        "reason": "ร่วงตาม BTC ETF ไหลออก กระแสลบ"
+        "reason": "ถูกกดตาม BTC ทดสอบแนวรับ oversold"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 0,
+      "confidence": 9,
       "price": 160.7,
       "tp": null,
       "sl": null,
       "rsi": 46.9,
-      "adx": 19.3,
+      "adx": 15.6,
       "reasons": [
-        "เทรนด์ขาขึ้น",
-        "ADX 19 ไซด์เวย์",
+        "เทรนด์ขาลง",
+        "ADX 16 ไซด์เวย์",
         "RSI 47"
       ],
       "ai": {
         "score": 0.1,
         "label": "neutral",
-        "reason": "ข่าวผสม เงินเยนอ่อนแต่ดอลลาร์ถอยหลัง NFP"
+        "reason": "ข่าวผสม จับตาตัวเลขจ้างงานสหรัฐ"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "LONG",
-      "confidence": 90,
-      "price": 3790.52,
-      "tp": 3837.12,
-      "sl": 3762.56,
-      "rsi": 70.9,
-      "adx": 36.2,
+      "confidence": 78,
+      "price": 3790.5,
+      "tp": 3816.52,
+      "sl": 3774.88,
+      "rsi": 70.8,
+      "adx": 41.7,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 36 เทรนด์แข็ง",
+        "ADX 42 เทรนด์แข็ง",
         "RSI 71"
       ],
       "ai": {
-        "score": 0.35,
-        "label": "bullish",
-        "reason": "ทองดีดกลับเหนือ 3,700 หลัง NFP อ่อน"
+        "score": 0.25,
+        "label": "neutral",
+        "reason": "ข่าวผสม มีทั้งสัญญาณฟื้นและไร้ทิศทาง"
       }
     }
   ]
