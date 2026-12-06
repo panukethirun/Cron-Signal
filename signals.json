@@ -1,88 +1,87 @@
 {
-  "updated_utc": "2026-12-06T03:50:53+00:00",
-  "updated_th": "6 ธ.ค. 2569, 10:50 น.",
+  "updated_utc": "2026-12-06T13:12:19+00:00",
+  "updated_th": "6 ธ.ค. 2569, 20:12 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
-      "signal": "SHORT",
-      "confidence": 60,
-      "price": 44202.87,
-      "tp": 41332.56,
-      "sl": 45925.06,
-      "rsi": 48.6,
-      "adx": 36.1,
+      "signal": "NEUTRAL",
+      "confidence": 7,
+      "price": 46612.02,
+      "tp": null,
+      "sl": null,
+      "rsi": 66.2,
+      "adx": 25.3,
       "reasons": [
         "เทรนด์ขาลง",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 36 เทรนด์แข็ง",
-        "RSI 49"
+        "ADX 25 เทรนด์แข็ง",
+        "RSI 66"
       ],
       "ai": {
         "score": -0.7,
         "label": "bearish",
-        "reason": "ข่าวลบหนัก ราคาดิ่ง เป้าแบงก์ลดลง"
+        "reason": "ข่าวร่วงหนัก ทะลุ 42,000 ดอลลาร์"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
-      "confidence": 26,
-      "price": 1395.85,
+      "confidence": 7,
+      "price": 1431.61,
       "tp": null,
       "sl": null,
-      "rsi": 54.6,
-      "adx": 31.1,
+      "rsi": 61.4,
+      "adx": 26.0,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 31 เทรนด์แข็ง",
-        "RSI 55"
+        "ADX 26 เทรนด์แข็ง",
+        "RSI 61"
       ],
       "ai": {
-        "score": -0.6,
+        "score": -0.5,
         "label": "bearish",
-        "reason": "ข่าวแครชหนัก ทดสอบแนวรับ oversold"
+        "reason": "ตามตลาดคริปโตที่กำลังดิ่งลง"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 11,
-      "price": 160.69,
+      "confidence": 17,
+      "price": 160.7,
       "tp": null,
       "sl": null,
-      "rsi": 46.5,
-      "adx": 20.2,
+      "rsi": 47.9,
+      "adx": 29.7,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 20 เริ่มมีเทรนด์",
-        "RSI 47"
+        "ADX 30 เทรนด์แข็ง",
+        "RSI 48"
       ],
       "ai": {
-        "score": 0.4,
-        "label": "bullish",
-        "reason": "เยนอ่อน ทะลุ 160 เสี่ยงแทรกแซง"
+        "score": 0.3,
+        "label": "neutral",
+        "reason": "ทะลุ 160 แต่เสี่ยงแทรกแซงสูง"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "LONG",
       "confidence": 78,
-      "price": 3790.48,
-      "tp": 3796.83,
-      "sl": 3786.67,
-      "rsi": 70.7,
-      "adx": 47.0,
+      "price": 3790.42,
+      "tp": 3793.75,
+      "sl": 3788.43,
+      "rsi": 70.3,
+      "adx": 47.8,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 47 เทรนด์แข็ง",
-        "RSI 71"
+        "ADX 48 เทรนด์แข็ง",
+        "RSI 70"
       ],
       "ai": {
-        "score": 0.1,
+        "score": 0.0,
         "label": "neutral",
-        "reason": "ข่าวผสมกัน มีทั้งเด้งและร่วง"
+        "reason": "ข่าวผสมกันระหว่างเด้งกับดิ่ง"
       }
     }
   ]
