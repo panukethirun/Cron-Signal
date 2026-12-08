@@ -1,87 +1,87 @@
 {
-  "updated_utc": "2026-12-08T04:12:50+00:00",
-  "updated_th": "8 ธ.ค. 2569, 11:12 น.",
+  "updated_utc": "2026-12-08T16:30:45+00:00",
+  "updated_th": "8 ธ.ค. 2569, 23:30 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 8,
-      "price": 47041.48,
+      "confidence": 20,
+      "price": 46408.84,
       "tp": null,
       "sl": null,
-      "rsi": 49.2,
-      "adx": 14.8,
+      "rsi": 37.8,
+      "adx": 14.5,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "ADX 15 ไซด์เวย์",
-        "RSI 49"
+        "RSI 38"
       ],
       "ai": {
-        "score": -0.6,
-        "label": "bearish",
-        "reason": "ข่าวลบหนัก ราคาดิ่ง เป้าแบงก์ลดลง"
+        "score": 0.1,
+        "label": "neutral",
+        "reason": "ข่าวผสม มีทั้งลบและบวก ไม่ชัดเจน"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
-      "confidence": 20,
-      "price": 1438.49,
+      "confidence": 33,
+      "price": 1413.88,
       "tp": null,
       "sl": null,
-      "rsi": 44.9,
-      "adx": 14.2,
+      "rsi": 36.2,
+      "adx": 13.3,
       "reasons": [
-        "เทรนด์ขาขึ้น",
-        "ADX 14 ไซด์เวย์",
-        "RSI 45"
+        "เทรนด์ขาลง",
+        "ADX 13 ไซด์เวย์",
+        "RSI 36"
       ],
       "ai": {
         "score": -0.2,
         "label": "bearish",
-        "reason": "ข่าวผสม แต่มีแรงกดดันจากตลาดคริปโต"
+        "reason": "ETF ไหลออกต่อเนื่อง ราคาอ่อนตัว"
       }
     },
     {
       "symbol": "USD/JPY",
-      "signal": "NEUTRAL",
-      "confidence": 21,
-      "price": 160.45,
-      "tp": null,
-      "sl": null,
-      "rsi": 49.8,
-      "adx": 37.1,
+      "signal": "LONG",
+      "confidence": 51,
+      "price": 160.64,
+      "tp": 160.94,
+      "sl": 160.45,
+      "rsi": 55.2,
+      "adx": 20.4,
       "reasons": [
-        "เทรนด์ขาลง",
-        "ADX 37 เทรนด์แข็ง",
-        "RSI 50"
+        "เทรนด์ขาขึ้น",
+        "เทรนด์ใหญ่หนุน",
+        "ADX 20 เริ่มมีเทรนด์",
+        "RSI 55"
       ],
       "ai": {
-        "score": 0.4,
-        "label": "bullish",
-        "reason": "ทะลุ 160 ใกล้โซนแทรกแซง เงินเยนอ่อน"
+        "score": 0.2,
+        "label": "neutral",
+        "reason": "ข่าวผสม เงินเยนฟื้นบ้าง แต่ยังเสี่ยงแทรกแซง"
       }
     },
     {
       "symbol": "XAU/USD",
-      "signal": "LONG",
-      "confidence": 54,
-      "price": 3781.96,
-      "tp": 3821.27,
-      "sl": 3758.38,
-      "rsi": 53.1,
-      "adx": 24.1,
+      "signal": "NEUTRAL",
+      "confidence": 34,
+      "price": 3781.92,
+      "tp": null,
+      "sl": null,
+      "rsi": 52.4,
+      "adx": 15.1,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 24 เริ่มมีเทรนด์",
-        "RSI 53"
+        "ADX 15 ไซด์เวย์",
+        "RSI 52"
       ],
       "ai": {
         "score": 0.1,
         "label": "neutral",
-        "reason": "ข่าวผสม รอผลประชุมเฟด ทองทรงตัว"
+        "reason": "โครงสร้างบวกแต่ติดต้าน 3800 ข่าวผสม"
       }
     }
   ]
