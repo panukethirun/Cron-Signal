@@ -1,87 +1,89 @@
 {
-  "updated_utc": "2026-12-09T02:26:40+00:00",
-  "updated_th": "9 ธ.ค. 2569, 09:26 น.",
+  "updated_utc": "2026-12-09T16:21:42+00:00",
+  "updated_th": "9 ธ.ค. 2569, 23:21 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
-      "signal": "NEUTRAL",
-      "confidence": 15,
-      "price": 47410.81,
-      "tp": null,
-      "sl": null,
-      "rsi": 51.1,
-      "adx": 13.2,
+      "signal": "LONG",
+      "confidence": 45,
+      "price": 50699.96,
+      "tp": 52223.99,
+      "sl": 49785.54,
+      "rsi": 77.6,
+      "adx": 32.2,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 13 ไซด์เวย์",
-        "RSI 51"
+        "สวนเทรนด์ใหญ่",
+        "ADX 32 เทรนด์แข็ง",
+        "RSI 78"
       ],
       "ai": {
-        "score": -0.5,
-        "label": "bearish",
-        "reason": "ข่าวลบหนัก ราคาร่วงต่อเนื่อง ยาวนานสุดเป็นประวัติการณ์"
+        "score": 0.1,
+        "label": "neutral",
+        "reason": "ข่าวผสม มีทั้งบวกและลบ ไม่มีทิศทางชัด"
       }
     },
     {
       "symbol": "ETH/USD",
-      "signal": "NEUTRAL",
-      "confidence": 15,
-      "price": 1426.97,
-      "tp": null,
-      "sl": null,
-      "rsi": 44.5,
-      "adx": 7.9,
+      "signal": "LONG",
+      "confidence": 36,
+      "price": 1521.85,
+      "tp": 1568.67,
+      "sl": 1493.76,
+      "rsi": 73.5,
+      "adx": 25.8,
       "reasons": [
-        "เทรนด์ขาลง",
-        "ADX 8 ไซด์เวย์",
-        "RSI 44"
+        "เทรนด์ขาขึ้น",
+        "สวนเทรนด์ใหญ่",
+        "ADX 26 เทรนด์แข็ง",
+        "RSI 74"
       ],
       "ai": {
-        "score": -0.4,
+        "score": -0.3,
         "label": "bearish",
-        "reason": "ETF ไหลออก 16 วันติด ราคาแตะจุดต่ำ"
+        "reason": "อ่อนแอกว่า BTC เสี่ยงลงถึง 1,000 ดอลลาร์"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "LONG",
-      "confidence": 52,
-      "price": 160.94,
-      "tp": 161.21,
-      "sl": 160.78,
-      "rsi": 69.7,
-      "adx": 20.7,
+      "confidence": 63,
+      "price": 161.19,
+      "tp": 161.48,
+      "sl": 161.02,
+      "rsi": 63.4,
+      "adx": 32.4,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 21 เริ่มมีเทรนด์",
-        "RSI 70"
+        "ADX 32 เทรนด์แข็ง",
+        "RSI 63"
       ],
       "ai": {
         "score": 0.3,
         "label": "bullish",
-        "reason": "ทะลุ 160 แต่มียับยั้งแทรกแซง เสี่ยงผันผวน"
+        "reason": "เยนอ่อน คาดทดสอบ 160-162"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 19,
-      "price": 3747.55,
+      "confidence": 36,
+      "price": 3782.46,
       "tp": null,
       "sl": null,
-      "rsi": 39.1,
-      "adx": 14.0,
+      "rsi": 53.5,
+      "adx": 16.1,
       "reasons": [
-        "เทรนด์ขาลง",
-        "ADX 14 ไซด์เวย์",
-        "RSI 39"
+        "เทรนด์ขาขึ้น",
+        "ADX 16 ไซด์เวย์",
+        "RSI 53"
       ],
       "ai": {
         "score": 0.1,
         "label": "neutral",
-        "reason": "โครงสร้างขาขึ้นแต่ชะลอ รอผลประชุมเฟด"
+        "reason": "โครงสร้างบวกแต่ชะลอใต้ 3,800 ก่อนเฟด"
       }
     }
   ]
