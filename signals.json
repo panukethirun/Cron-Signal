@@ -1,89 +1,87 @@
 {
-  "updated_utc": "2026-12-09T16:21:42+00:00",
-  "updated_th": "9 ธ.ค. 2569, 23:21 น.",
+  "updated_utc": "2026-12-10T06:43:17+00:00",
+  "updated_th": "10 ธ.ค. 2569, 13:43 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
-      "signal": "LONG",
-      "confidence": 45,
-      "price": 50699.96,
-      "tp": 52223.99,
-      "sl": 49785.54,
-      "rsi": 77.6,
-      "adx": 32.2,
+      "signal": "NEUTRAL",
+      "confidence": 14,
+      "price": 48606.51,
+      "tp": null,
+      "sl": null,
+      "rsi": 43.1,
+      "adx": 25.0,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "สวนเทรนด์ใหญ่",
-        "ADX 32 เทรนด์แข็ง",
-        "RSI 78"
+        "ADX 25 เริ่มมีเทรนด์",
+        "RSI 43"
       ],
       "ai": {
-        "score": 0.1,
-        "label": "neutral",
-        "reason": "ข่าวผสม มีทั้งบวกและลบ ไม่มีทิศทางชัด"
+        "score": -0.5,
+        "label": "bearish",
+        "reason": "ข่าวลบเด่น Burry, GameStop ขาย, ขาลงยาวสุดเป็นประวัติการณ์"
       }
     },
     {
       "symbol": "ETH/USD",
-      "signal": "LONG",
-      "confidence": 36,
-      "price": 1521.85,
-      "tp": 1568.67,
-      "sl": 1493.76,
-      "rsi": 73.5,
-      "adx": 25.8,
+      "signal": "NEUTRAL",
+      "confidence": 5,
+      "price": 1482.59,
+      "tp": null,
+      "sl": null,
+      "rsi": 52.0,
+      "adx": 18.1,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "สวนเทรนด์ใหญ่",
-        "ADX 26 เทรนด์แข็ง",
-        "RSI 74"
+        "ADX 18 ไซด์เวย์",
+        "RSI 52"
       ],
       "ai": {
-        "score": -0.3,
+        "score": -0.2,
         "label": "bearish",
-        "reason": "อ่อนแอกว่า BTC เสี่ยงลงถึง 1,000 ดอลลาร์"
+        "reason": "ราคาผันผวน กังวล Fed และกระแสเงินไหลออกเชิงลบ"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "LONG",
-      "confidence": 63,
-      "price": 161.19,
-      "tp": 161.48,
-      "sl": 161.02,
-      "rsi": 63.4,
-      "adx": 32.4,
+      "confidence": 35,
+      "price": 160.92,
+      "tp": 161.32,
+      "sl": 160.67,
+      "rsi": 43.5,
+      "adx": 25.0,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 32 เทรนด์แข็ง",
-        "RSI 63"
+        "ADX 25 เทรนด์แข็ง",
+        "RSI 43"
       ],
       "ai": {
-        "score": 0.3,
+        "score": 0.6,
         "label": "bullish",
-        "reason": "เยนอ่อน คาดทดสอบ 160-162"
+        "reason": "Fed ขึ้นดอกเบี้ย hawkish เยนอ่อนสุดรอบหลายเดือน"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 36,
-      "price": 3782.46,
+      "confidence": 15,
+      "price": 3774.24,
       "tp": null,
       "sl": null,
-      "rsi": 53.5,
-      "adx": 16.1,
+      "rsi": 45.7,
+      "adx": 17.6,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 16 ไซด์เวย์",
-        "RSI 53"
+        "ADX 18 ไซด์เวย์",
+        "RSI 46"
       ],
       "ai": {
         "score": 0.1,
         "label": "neutral",
-        "reason": "โครงสร้างบวกแต่ชะลอใต้ 3,800 ก่อนเฟด"
+        "reason": "สัญญาณผสม แนวโน้มขาขึ้นแต่หยุดชะงักก่อน Fed"
       }
     }
   ]
