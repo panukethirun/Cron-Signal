@@ -1,87 +1,86 @@
 {
-  "updated_utc": "2026-12-12T07:34:43+00:00",
-  "updated_th": "12 ธ.ค. 2569, 14:34 น.",
+  "updated_utc": "2026-12-12T23:56:51+00:00",
+  "updated_th": "13 ธ.ค. 2569, 06:56 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
       "confidence": 7,
-      "price": 47537.95,
+      "price": 47638.12,
       "tp": null,
       "sl": null,
-      "rsi": 57.5,
-      "adx": 24.8,
+      "rsi": 50.0,
+      "adx": 25.1,
       "reasons": [
-        "เทรนด์ขาลง",
-        "ADX 25 เริ่มมีเทรนด์",
-        "RSI 58"
+        "เทรนด์ขาขึ้น",
+        "ADX 25 เทรนด์แข็ง",
+        "RSI 50"
       ],
       "ai": {
-        "score": -0.5,
+        "score": -0.6,
         "label": "bearish",
-        "reason": "ข่าวลบหนัก ราคาร่วง 48K สัญญาณเครียด"
+        "reason": "ข่าวลบหนัก BTC ร่วง 5% หลายสำนักคาดลงต่อ"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
       "confidence": 5,
-      "price": 1460.99,
+      "price": 1458.52,
       "tp": null,
       "sl": null,
-      "rsi": 56.0,
-      "adx": 19.6,
+      "rsi": 47.3,
+      "adx": 16.5,
       "reasons": [
-        "เทรนด์ขาลง",
-        "ADX 20 ไซด์เวย์",
-        "RSI 56"
+        "เทรนด์ขาขึ้น",
+        "ADX 16 ไซด์เวย์",
+        "RSI 47"
       ],
       "ai": {
-        "score": -0.4,
+        "score": -0.3,
         "label": "bearish",
-        "reason": "ราคาร่วงทดสอบแนวรับ ทอม ลี ชี้ผิดปัจจัยพื้นฐาน"
+        "reason": "ETH ใต้ 1500 แต่อาจมีสัญญาณ bottom"
       }
     },
     {
       "symbol": "USD/JPY",
-      "signal": "LONG",
-      "confidence": 38,
-      "price": 161.33,
-      "tp": 161.7,
-      "sl": 161.11,
-      "rsi": 47.0,
-      "adx": 27.4,
+      "signal": "NEUTRAL",
+      "confidence": 13,
+      "price": 161.31,
+      "tp": null,
+      "sl": null,
+      "rsi": 46.7,
+      "adx": 15.8,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 27 เทรนด์แข็ง",
+        "ADX 16 ไซด์เวย์",
         "RSI 47"
       ],
       "ai": {
-        "score": 0.6,
+        "score": 0.5,
         "label": "bullish",
-        "reason": "ดอลลาร์แข็ง เฟดขึ้นดอกเบี้ย ญี่ปุ่นเตือนแทรกแซง"
+        "reason": "ดอลลาร์แข็ง เยนอ่อน แม้ญี่ปุ่นเตือนแทรกแซง"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 3,
-      "price": 3728.98,
+      "confidence": 2,
+      "price": 3729.65,
       "tp": null,
       "sl": null,
-      "rsi": 55.1,
-      "adx": 10.0,
+      "rsi": 56.0,
+      "adx": 8.2,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 10 ไซด์เวย์",
-        "RSI 55"
+        "ADX 8 ไซด์เวย์",
+        "RSI 56"
       ],
       "ai": {
-        "score": 0.1,
+        "score": 0.2,
         "label": "neutral",
-        "reason": "ฟื้นตัวแต่ยังกดดันหลังเฟด ข่าวผสม"
+        "reason": "ทองฟื้นเหนือ 3700 แต่ยังผันผวนหลัง selloff"
       }
     }
   ]
