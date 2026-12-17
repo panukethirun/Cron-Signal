@@ -1,88 +1,86 @@
 {
-  "updated_utc": "2026-12-17T00:51:18+00:00",
-  "updated_th": "17 ธ.ค. 2569, 07:51 น.",
+  "updated_utc": "2026-12-17T07:02:44+00:00",
+  "updated_th": "17 ธ.ค. 2569, 14:02 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 22,
-      "price": 44413.0,
+      "confidence": 8,
+      "price": 45101.89,
       "tp": null,
       "sl": null,
-      "rsi": 54.6,
-      "adx": 26.7,
+      "rsi": 60.6,
+      "adx": 27.1,
       "reasons": [
         "เทรนด์ขาลง",
         "ADX 27 เทรนด์แข็ง",
-        "RSI 55"
+        "RSI 61"
       ],
       "ai": {
-        "score": -0.35,
+        "score": -0.45,
         "label": "bearish",
-        "reason": "ข่าวลบเรื่องราคาร่วงและมุมมองเชิงลบ ยังกดดัน"
+        "reason": "ข่าวลบหนัก ราคาร่วงครึ่งปี กระแสวิจารณ์เชิงลบ"
       }
     },
     {
       "symbol": "ETH/USD",
-      "signal": "SHORT",
-      "confidence": 46,
-      "price": 1371.21,
-      "tp": 1329.65,
-      "sl": 1396.15,
-      "rsi": 52.5,
-      "adx": 27.7,
+      "signal": "NEUTRAL",
+      "confidence": 7,
+      "price": 1405.42,
+      "tp": null,
+      "sl": null,
+      "rsi": 64.1,
+      "adx": 25.4,
       "reasons": [
         "เทรนด์ขาลง",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 28 เทรนด์แข็ง",
-        "RSI 52"
+        "ADX 25 เทรนด์แข็ง",
+        "RSI 64"
       ],
       "ai": {
-        "score": -0.4,
+        "score": -0.2,
         "label": "bearish",
-        "reason": "ETH ร่วงหนักสุดตั้งแต่ปี 2022 เป้าราคาถูกหั่น"
+        "reason": "เป้าราคาถูกหั่น ยังอ่อนแอหลังร่วง แต่มีแรงซื้อกลับ"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 16,
-      "price": 162.09,
+      "confidence": 24,
+      "price": 162.15,
       "tp": null,
       "sl": null,
-      "rsi": 51.0,
-      "adx": 19.8,
+      "rsi": 54.2,
+      "adx": 14.2,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 20 ไซด์เวย์",
-        "RSI 51"
+        "ADX 14 ไซด์เวย์",
+        "RSI 54"
       ],
       "ai": {
-        "score": 0.3,
+        "score": 0.25,
         "label": "bullish",
-        "reason": "เยนอ่อนใกล้จุดเสี่ยงแทรกแซง หนุนดอลลาร์แข็ง"
+        "reason": "เยนอ่อนใกล้จุดแทรกแซง แต่ความเสี่ยง BoJ กดดัน"
       }
     },
     {
       "symbol": "XAU/USD",
-      "signal": "SHORT",
-      "confidence": 55,
-      "price": 3659.9,
-      "tp": 3620.14,
-      "sl": 3683.76,
-      "rsi": 49.1,
-      "adx": 33.0,
+      "signal": "NEUTRAL",
+      "confidence": 7,
+      "price": 3680.0,
+      "tp": null,
+      "sl": null,
+      "rsi": 58.6,
+      "adx": 24.1,
       "reasons": [
         "เทรนด์ขาลง",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 33 เทรนด์แข็ง",
-        "RSI 49"
+        "ADX 24 เริ่มมีเทรนด์",
+        "RSI 59"
       ],
       "ai": {
-        "score": -0.3,
+        "score": -0.4,
         "label": "bearish",
-        "reason": "ทองถูกกดดันจากคาดการณ์เฟดขึ้นดอกเบี้ยและแรงขาย"
+        "reason": "โมเมนตัมขาลง ขายเมื่อเด้ง รับแรงกดก่อน PPI"
       }
     }
   ]
