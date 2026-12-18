@@ -1,88 +1,89 @@
 {
-  "updated_utc": "2026-12-18T17:37:41+00:00",
-  "updated_th": "19 ธ.ค. 2569, 00:37 น.",
+  "updated_utc": "2026-12-18T21:50:24+00:00",
+  "updated_th": "19 ธ.ค. 2569, 04:50 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
-      "signal": "NEUTRAL",
-      "confidence": 7,
-      "price": 45661.57,
-      "tp": null,
-      "sl": null,
-      "rsi": 59.7,
-      "adx": 24.2,
+      "signal": "LONG",
+      "confidence": 30,
+      "price": 45658.43,
+      "tp": 46956.98,
+      "sl": 44879.3,
+      "rsi": 58.5,
+      "adx": 21.8,
       "reasons": [
-        "เทรนด์ขาลง",
-        "ADX 24 เริ่มมีเทรนด์",
-        "RSI 60"
+        "เทรนด์ขาขึ้น",
+        "สวนเทรนด์ใหญ่",
+        "ADX 22 เริ่มมีเทรนด์",
+        "RSI 59"
       ],
       "ai": {
-        "score": -0.35,
+        "score": -0.2,
         "label": "bearish",
-        "reason": "ข่าวลบกดดัน ราคาร่วงหนักและเป้าราคา MSTR ถูกหั่น"
+        "reason": "ข่าวลบเรื่องราคาร่วงครึ่งหนึ่ง ยังกดดัน"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "LONG",
-      "confidence": 62,
-      "price": 1498.47,
-      "tp": 1551.78,
-      "sl": 1466.49,
-      "rsi": 68.2,
-      "adx": 24.7,
+      "confidence": 68,
+      "price": 1501.73,
+      "tp": 1549.58,
+      "sl": 1473.02,
+      "rsi": 68.0,
+      "adx": 27.1,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 25 เริ่มมีเทรนด์",
+        "ADX 27 เทรนด์แข็ง",
         "RSI 68"
       ],
       "ai": {
-        "score": -0.2,
-        "label": "bearish",
-        "reason": "ยืนเหนือ 1,400 แต่แนวโน้มอ่อนและยังเปราะบาง"
+        "score": 0.1,
+        "label": "neutral",
+        "reason": "ETF ไหลกลับแต่แนวโน้มอ่อน ยังไม่ชัด"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "LONG",
-      "confidence": 34,
-      "price": 161.68,
-      "tp": 162.11,
-      "sl": 161.42,
-      "rsi": 56.6,
-      "adx": 24.5,
+      "confidence": 30,
+      "price": 161.81,
+      "tp": 162.21,
+      "sl": 161.57,
+      "rsi": 59.8,
+      "adx": 21.3,
       "reasons": [
         "เทรนด์ขาลง",
         "เทรนด์ใหญ่หนุน",
-        "ADX 25 เริ่มมีเทรนด์",
-        "RSI 57"
+        "ADX 21 เริ่มมีเทรนด์",
+        "RSI 60"
       ],
       "ai": {
-        "score": 0.1,
-        "label": "neutral",
-        "reason": "BOJ ขึ้นดอกเบี้ยตามคาด เยนผันผวนทิศทางก้ำกึ่ง"
+        "score": 0.3,
+        "label": "bullish",
+        "reason": "เยนอ่อนหลัง BOJ ขึ้นดอกเบี้ยตามคาด"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 49,
-      "price": 3649.13,
+      "confidence": 27,
+      "price": 3657.53,
       "tp": null,
       "sl": null,
-      "rsi": 41.4,
-      "adx": 19.5,
+      "rsi": 47.4,
+      "adx": 16.2,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 20 ไซด์เวย์",
-        "RSI 41"
+        "ADX 16 ไซด์เวย์",
+        "RSI 47"
       ],
       "ai": {
         "score": -0.2,
         "label": "bearish",
-        "reason": "แรงขายกดดันก่อนข้อมูล PPI และแนวต้านเหนือ 3,700"
+        "reason": "แรงขายหลัง Fed และแนวต้านกดดัน"
       }
     }
   ]
