@@ -1,89 +1,73 @@
 {
-  "updated_utc": "2026-12-19T01:09:06+00:00",
-  "updated_th": "19 ธ.ค. 2569, 08:09 น.",
+  "updated_utc": "2026-12-19T07:43:08+00:00",
+  "updated_th": "19 ธ.ค. 2569, 14:43 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "LONG",
-      "confidence": 34,
-      "price": 46264.22,
-      "tp": 47560.91,
-      "sl": 45486.21,
-      "rsi": 64.2,
-      "adx": 24.4,
+      "confidence": 46,
+      "price": 47172.81,
+      "tp": 48419.95,
+      "sl": 46424.53,
+      "rsi": 70.0,
+      "adx": 33.4,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "สวนเทรนด์ใหญ่",
-        "ADX 24 เริ่มมีเทรนด์",
-        "RSI 64"
+        "ADX 33 เทรนด์แข็ง",
+        "RSI 70"
       ],
-      "ai": {
-        "score": -0.15,
-        "label": "bearish",
-        "reason": "ข่าวลบเรื่องราคาร่วงและบทความวิจารณ์ กด sentiment"
-      }
+      "ai": null
     },
     {
       "symbol": "ETH/USD",
       "signal": "LONG",
-      "confidence": 88,
-      "price": 1543.19,
-      "tp": 1598.09,
-      "sl": 1510.25,
-      "rsi": 73.3,
-      "adx": 35.1,
+      "confidence": 100,
+      "price": 1571.13,
+      "tp": 1621.78,
+      "sl": 1540.74,
+      "rsi": 75.1,
+      "adx": 46.5,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 35 เทรนด์แข็ง",
-        "RSI 73"
+        "ADX 46 เทรนด์แข็ง",
+        "RSI 75"
       ],
-      "ai": {
-        "score": -0.1,
-        "label": "bearish",
-        "reason": "ข่าวคาด ETH อาจร่วงต่ำกว่า 1,000 ดอลลาร์"
-      }
+      "ai": null
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 28,
+      "confidence": 33,
       "price": 161.8,
       "tp": null,
       "sl": null,
-      "rsi": 59.1,
-      "adx": 16.7,
+      "rsi": 58.3,
+      "adx": 13.1,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 17 ไซด์เวย์",
-        "RSI 59"
+        "ADX 13 ไซด์เวย์",
+        "RSI 58"
       ],
-      "ai": {
-        "score": 0.25,
-        "label": "bullish",
-        "reason": "เยนอ่อนหลัง BOJ ขึ้นดอกเบี้ยตามคาด ดอลลาร์แข็ง"
-      }
+      "ai": null
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 25,
-      "price": 3653.97,
+      "confidence": 23,
+      "price": 3654.04,
       "tp": null,
       "sl": null,
-      "rsi": 45.2,
-      "adx": 14.9,
+      "rsi": 45.3,
+      "adx": 13.8,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 15 ไซด์เวย์",
+        "ADX 14 ไซด์เวย์",
         "RSI 45"
       ],
-      "ai": {
-        "score": -0.2,
-        "label": "bearish",
-        "reason": "ดอลลาร์แข็ง กดทองคำ แนวต้าน 3,700 ยังหนัก"
-      }
+      "ai": null
     }
   ]
 }
