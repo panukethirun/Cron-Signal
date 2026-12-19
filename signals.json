@@ -1,73 +1,89 @@
 {
-  "updated_utc": "2026-12-19T07:43:08+00:00",
-  "updated_th": "19 ธ.ค. 2569, 14:43 น.",
+  "updated_utc": "2026-12-19T13:59:37+00:00",
+  "updated_th": "19 ธ.ค. 2569, 20:59 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "LONG",
-      "confidence": 46,
-      "price": 47172.81,
-      "tp": 48419.95,
-      "sl": 46424.53,
-      "rsi": 70.0,
-      "adx": 33.4,
+      "confidence": 51,
+      "price": 47306.09,
+      "tp": 48351.87,
+      "sl": 46678.62,
+      "rsi": 68.8,
+      "adx": 36.8,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "สวนเทรนด์ใหญ่",
-        "ADX 33 เทรนด์แข็ง",
-        "RSI 70"
+        "ADX 37 เทรนด์แข็ง",
+        "RSI 69"
       ],
-      "ai": null
+      "ai": {
+        "score": 0.1,
+        "label": "neutral",
+        "reason": "ข่าวบวกลบปนกัน มีความกลัวและแรงกดดันราคา"
+      }
     },
     {
       "symbol": "ETH/USD",
       "signal": "LONG",
-      "confidence": 100,
-      "price": 1571.13,
-      "tp": 1621.78,
-      "sl": 1540.74,
-      "rsi": 75.1,
-      "adx": 46.5,
+      "confidence": 78,
+      "price": 1563.39,
+      "tp": 1608.69,
+      "sl": 1536.21,
+      "rsi": 67.8,
+      "adx": 52.7,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 46 เทรนด์แข็ง",
-        "RSI 75"
+        "ADX 53 แรงมาก ระวังกลับตัว",
+        "RSI 68"
       ],
-      "ai": null
+      "ai": {
+        "score": 0.15,
+        "label": "neutral",
+        "reason": "รีบาวด์แต่ยังขาดการยืนยันจากวอลุ่มและอนุพันธ์"
+      }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 33,
-      "price": 161.8,
+      "confidence": 9,
+      "price": 161.77,
       "tp": null,
       "sl": null,
-      "rsi": 58.3,
-      "adx": 13.1,
+      "rsi": 54.3,
+      "adx": 10.3,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 13 ไซด์เวย์",
-        "RSI 58"
+        "ADX 10 ไซด์เวย์",
+        "RSI 54"
       ],
-      "ai": null
+      "ai": {
+        "score": 0.1,
+        "label": "neutral",
+        "reason": "BOJ ขึ้นดอกเบี้ยแต่เยนอ่อนสลับแข็ง ทิศทางไม่ชัด"
+      }
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
       "confidence": 23,
-      "price": 3654.04,
+      "price": 3654.06,
       "tp": null,
       "sl": null,
-      "rsi": 45.3,
-      "adx": 13.8,
+      "rsi": 45.4,
+      "adx": 14.0,
       "reasons": [
         "เทรนด์ขาลง",
         "ADX 14 ไซด์เวย์",
         "RSI 45"
       ],
-      "ai": null
+      "ai": {
+        "score": -0.15,
+        "label": "neutral",
+        "reason": "แรงขายหลัง Fed แต่แนวรับยังยืนได้ ข่าวปนกัน"
+      }
     }
   ]
 }
