@@ -1,66 +1,66 @@
 {
-  "updated_utc": "2026-12-20T06:02:52+00:00",
-  "updated_th": "20 ธ.ค. 2569, 13:02 น.",
+  "updated_utc": "2026-12-20T11:58:20+00:00",
+  "updated_th": "20 ธ.ค. 2569, 18:58 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 14,
-      "price": 46497.91,
+      "confidence": 0,
+      "price": 46546.47,
       "tp": null,
       "sl": null,
-      "rsi": 43.6,
-      "adx": 25.4,
+      "rsi": 46.6,
+      "adx": 23.9,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 25 เทรนด์แข็ง",
-        "RSI 44"
+        "ADX 24 เริ่มมีเทรนด์",
+        "RSI 47"
       ],
       "ai": {
-        "score": -0.15,
-        "label": "bearish",
-        "reason": "ข่าวลบเรื่อง extreme fear และ ETF ไหลออก"
+        "score": 0.1,
+        "label": "neutral",
+        "reason": "ข่าวผสม ทั้งความกลัวและแรงซื้อกลับ"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
-      "confidence": 24,
-      "price": 1547.37,
+      "confidence": 17,
+      "price": 1552.48,
       "tp": null,
       "sl": null,
-      "rsi": 50.4,
-      "adx": 28.3,
+      "rsi": 54.1,
+      "adx": 20.2,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 28 เทรนด์แข็ง",
-        "RSI 50"
+        "ADX 20 เริ่มมีเทรนด์",
+        "RSI 54"
       ],
       "ai": {
-        "score": 0.1,
+        "score": 0.15,
         "label": "neutral",
-        "reason": "มีทั้งข่าวฟื้นตัวและคาดการณ์ร่วงต่ำกว่า 1,000"
+        "reason": "มีแรงซื้อกลับแต่ยังเสี่ยงหลุด 1,000"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 14,
-      "price": 161.79,
+      "confidence": 16,
+      "price": 161.74,
       "tp": null,
       "sl": null,
-      "rsi": 54.1,
-      "adx": 17.1,
+      "rsi": 45.6,
+      "adx": 18.9,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 17 ไซด์เวย์",
-        "RSI 54"
+        "ADX 19 ไซด์เวย์",
+        "RSI 46"
       ],
       "ai": {
-        "score": -0.1,
-        "label": "neutral",
-        "reason": "เยนแข็งจาก risk aversion แต่ยังอ่อนหลัง BoJ"
+        "score": -0.2,
+        "label": "bearish",
+        "reason": "เยนแข็งค่าจาก risk aversion กดดอลลาร์"
       }
     },
     {
@@ -70,15 +70,15 @@
       "price": 3654.05,
       "tp": null,
       "sl": null,
-      "rsi": 45.5,
+      "rsi": 45.8,
       "adx": 14.3,
       "reasons": [
         "เทรนด์ขาลง",
         "ADX 14 ไซด์เวย์",
-        "RSI 45"
+        "RSI 46"
       ],
       "ai": {
-        "score": -0.2,
+        "score": -0.25,
         "label": "bearish",
         "reason": "แรงขายต่อเนื่อง เสี่ยงหลุดแนวรับสำคัญ"
       }
