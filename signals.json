@@ -1,88 +1,88 @@
 {
-  "updated_utc": "2026-12-21T01:04:32+00:00",
-  "updated_th": "21 ธ.ค. 2569, 08:04 น.",
+  "updated_utc": "2026-12-21T07:09:15+00:00",
+  "updated_th": "21 ธ.ค. 2569, 14:09 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
-      "signal": "NEUTRAL",
-      "confidence": 5,
-      "price": 45812.59,
-      "tp": null,
-      "sl": null,
-      "rsi": 38.9,
-      "adx": 19.6,
+      "signal": "SHORT",
+      "confidence": 33,
+      "price": 45857.22,
+      "tp": 44890.77,
+      "sl": 46437.09,
+      "rsi": 42.3,
+      "adx": 23.7,
       "reasons": [
-        "เทรนด์ขาขึ้น",
-        "ADX 20 ไซด์เวย์",
-        "RSI 39"
+        "เทรนด์ขาลง",
+        "สวนเทรนด์ใหญ่",
+        "ADX 24 เริ่มมีเทรนด์",
+        "RSI 42"
       ],
       "ai": {
-        "score": -0.15,
+        "score": -0.35,
         "label": "bearish",
-        "reason": "ข่าวลบธนาคารและ MSTR กดดัน แม้มีสัญญาณฟื้นตัว"
+        "reason": "ข่าวลบเรื่องวิกฤตธนาคารและความกลัวสุดขีดกดดันราคา"
       }
     },
     {
       "symbol": "ETH/USD",
-      "signal": "NEUTRAL",
-      "confidence": 5,
-      "price": 1513.76,
-      "tp": null,
-      "sl": null,
-      "rsi": 37.8,
-      "adx": 16.8,
-      "reasons": [
-        "เทรนด์ขาขึ้น",
-        "ADX 17 ไซด์เวย์",
-        "RSI 38"
-      ],
-      "ai": {
-        "score": -0.1,
-        "label": "bearish",
-        "reason": "นักลงทุนลดสถานะ long ราคาเสี่ยงลงต่ำกว่า 1,000"
-      }
-    },
-    {
-      "symbol": "USD/JPY",
       "signal": "SHORT",
-      "confidence": 24,
-      "price": 161.67,
-      "tp": 161.28,
-      "sl": 161.91,
-      "rsi": 45.7,
-      "adx": 21.7,
+      "confidence": 31,
+      "price": 1518.52,
+      "tp": 1480.78,
+      "sl": 1541.16,
+      "rsi": 43.7,
+      "adx": 22.2,
       "reasons": [
         "เทรนด์ขาลง",
         "สวนเทรนด์ใหญ่",
         "ADX 22 เริ่มมีเทรนด์",
-        "RSI 46"
+        "RSI 44"
       ],
       "ai": {
-        "score": -0.2,
+        "score": 0.15,
+        "label": "neutral",
+        "reason": "ราคายืนเหนือแนวรับและฟิวเจอร์สเอียง{long แต่ข่าวผสม"
+      }
+    },
+    {
+      "symbol": "USD/JPY",
+      "signal": "NEUTRAL",
+      "confidence": 43,
+      "price": 161.87,
+      "tp": null,
+      "sl": null,
+      "rsi": 56.1,
+      "adx": 17.3,
+      "reasons": [
+        "เทรนด์ขาขึ้น",
+        "ADX 17 ไซด์เวย์",
+        "RSI 56"
+      ],
+      "ai": {
+        "score": -0.3,
         "label": "bearish",
-        "reason": "เยนแข็งค่าจาก risk aversion แม้ BoJ ขึ้นดอกเบี้ย"
+        "reason": "เยนแข็งค่าจากความเสี่ยงต่ำและคาด BoJ ขึ้นดอกเบี้ย"
       }
     },
     {
       "symbol": "XAU/USD",
-      "signal": "LONG",
-      "confidence": 43,
-      "price": 3682.4,
-      "tp": 3692.51,
-      "sl": 3676.34,
-      "rsi": 84.8,
-      "adx": 31.0,
+      "signal": "NEUTRAL",
+      "confidence": 7,
+      "price": 3651.84,
+      "tp": null,
+      "sl": null,
+      "rsi": 44.9,
+      "adx": 24.9,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "สวนเทรนด์ใหญ่",
-        "ADX 31 เทรนด์แข็ง",
-        "RSI 85"
+        "ADX 25 เริ่มมีเทรนด์",
+        "RSI 45"
       ],
       "ai": {
-        "score": 0.05,
-        "label": "neutral",
-        "reason": "ข่าวผสม ขายทำกำไรหลัง Fed แต่แนวรับยังยืน"
+        "score": -0.35,
+        "label": "bearish",
+        "reason": "ทองคำร่วงต่อเนื่องและดอลลาร์แข็งค่ากดดัน"
       }
     }
   ]
