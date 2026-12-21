@@ -1,61 +1,62 @@
 {
-  "updated_utc": "2026-12-20T21:25:52+00:00",
-  "updated_th": "21 ธ.ค. 2569, 04:25 น.",
+  "updated_utc": "2026-12-21T01:04:32+00:00",
+  "updated_th": "21 ธ.ค. 2569, 08:04 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 37,
-      "price": 46670.64,
+      "confidence": 5,
+      "price": 45812.59,
       "tp": null,
       "sl": null,
-      "rsi": 50.2,
-      "adx": 16.7,
+      "rsi": 38.9,
+      "adx": 19.6,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 17 ไซด์เวย์",
-        "RSI 50"
+        "ADX 20 ไซด์เวย์",
+        "RSI 39"
       ],
       "ai": {
-        "score": 0.1,
-        "label": "neutral",
-        "reason": "ข่าวผสม ทั้งความกลัววิกฤตธนาคารและการเด้งขึ้นเหนือ 46,000"
+        "score": -0.15,
+        "label": "bearish",
+        "reason": "ข่าวลบธนาคารและ MSTR กดดัน แม้มีสัญญาณฟื้นตัว"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
-      "confidence": 23,
-      "price": 1549.79,
+      "confidence": 5,
+      "price": 1513.76,
       "tp": null,
       "sl": null,
-      "rsi": 51.2,
-      "adx": 13.6,
+      "rsi": 37.8,
+      "adx": 16.8,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 14 ไซด์เวย์",
-        "RSI 51"
+        "ADX 17 ไซด์เวย์",
+        "RSI 38"
       ],
       "ai": {
-        "score": 0.15,
-        "label": "neutral",
-        "reason": "ราคาเด้ง 9% แต่เทรดเดอร์ลดสถานะ long ลง"
+        "score": -0.1,
+        "label": "bearish",
+        "reason": "นักลงทุนลดสถานะ long ราคาเสี่ยงลงต่ำกว่า 1,000"
       }
     },
     {
       "symbol": "USD/JPY",
-      "signal": "NEUTRAL",
-      "confidence": 16,
-      "price": 161.73,
-      "tp": null,
-      "sl": null,
-      "rsi": 47.9,
-      "adx": 19.3,
+      "signal": "SHORT",
+      "confidence": 24,
+      "price": 161.67,
+      "tp": 161.28,
+      "sl": 161.91,
+      "rsi": 45.7,
+      "adx": 21.7,
       "reasons": [
-        "เทรนด์ขาขึ้น",
-        "ADX 19 ไซด์เวย์",
-        "RSI 48"
+        "เทรนด์ขาลง",
+        "สวนเทรนด์ใหญ่",
+        "ADX 22 เริ่มมีเทรนด์",
+        "RSI 46"
       ],
       "ai": {
         "score": -0.2,
@@ -65,23 +66,23 @@
     },
     {
       "symbol": "XAU/USD",
-      "signal": "SHORT",
-      "confidence": 22,
-      "price": 3654.05,
-      "tp": 3651.25,
-      "sl": 3655.72,
-      "rsi": 44.0,
-      "adx": 20.0,
+      "signal": "LONG",
+      "confidence": 43,
+      "price": 3682.4,
+      "tp": 3692.51,
+      "sl": 3676.34,
+      "rsi": 84.8,
+      "adx": 31.0,
       "reasons": [
-        "เทรนด์ขาลง",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 20 เริ่มมีเทรนด์",
-        "RSI 44"
+        "เทรนด์ขาขึ้น",
+        "สวนเทรนด์ใหญ่",
+        "ADX 31 เทรนด์แข็ง",
+        "RSI 85"
       ],
       "ai": {
-        "score": 0.0,
+        "score": 0.05,
         "label": "neutral",
-        "reason": "ข่าวผสม ขายหลัง Fed แต่มีสัญญาณกลับตัว bullish"
+        "reason": "ข่าวผสม ขายทำกำไรหลัง Fed แต่แนวรับยังยืน"
       }
     }
   ]
