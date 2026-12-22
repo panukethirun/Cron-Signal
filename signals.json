@@ -1,87 +1,72 @@
 {
-  "updated_utc": "2026-12-22T15:45:00+00:00",
-  "updated_th": "22 ธ.ค. 2569, 22:45 น.",
+  "updated_utc": "2026-12-22T21:22:51+00:00",
+  "updated_th": "23 ธ.ค. 2569, 04:22 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 15,
-      "price": 45560.5,
+      "confidence": 27,
+      "price": 47467.9,
       "tp": null,
       "sl": null,
-      "rsi": 53.9,
-      "adx": 18.0,
+      "rsi": 72.6,
+      "adx": 19.5,
       "reasons": [
-        "เทรนด์ขาลง",
-        "ADX 18 ไซด์เวย์",
-        "RSI 54"
+        "เทรนด์ขาขึ้น",
+        "ADX 20 ไซด์เวย์",
+        "RSI 73"
       ],
-      "ai": {
-        "score": -0.35,
-        "label": "bearish",
-        "reason": "BTC ไม่ตามตลาดหุ้น วิตกธนาคารล้มและแนวโน้มลบ"
-      }
+      "ai": null
     },
     {
       "symbol": "ETH/USD",
-      "signal": "NEUTRAL",
-      "confidence": 13,
-      "price": 1474.73,
-      "tp": null,
-      "sl": null,
-      "rsi": 46.9,
-      "adx": 23.1,
+      "signal": "LONG",
+      "confidence": 30,
+      "price": 1532.05,
+      "tp": 1576.92,
+      "sl": 1505.13,
+      "rsi": 67.1,
+      "adx": 21.8,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 23 เริ่มมีเทรนด์",
-        "RSI 47"
+        "เทรนด์ใหญ่หนุน",
+        "ADX 22 เริ่มมีเทรนด์",
+        "RSI 67"
       ],
-      "ai": {
-        "score": -0.4,
-        "label": "bearish",
-        "reason": "ETH ร่วง 4.47% แม้ ETF ไหลเข้า แนวโน้มยังอ่อน"
-      }
+      "ai": null
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 12,
-      "price": 161.57,
+      "confidence": 6,
+      "price": 161.67,
       "tp": null,
       "sl": null,
-      "rsi": 45.4,
-      "adx": 22.5,
+      "rsi": 51.7,
+      "adx": 20.0,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 22 เริ่มมีเทรนด์",
-        "RSI 45"
+        "ADX 20 ไซด์เวย์",
+        "RSI 52"
       ],
-      "ai": {
-        "score": 0.15,
-        "label": "neutral",
-        "reason": "ข่าวผสม เยนแข็งจาก risk-off แต่ยังทดสอบ 160"
-      }
+      "ai": null
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 24,
-      "price": 3605.75,
+      "confidence": 17,
+      "price": 3599.49,
       "tp": null,
       "sl": null,
-      "rsi": 48.1,
-      "adx": 29.0,
+      "rsi": 47.2,
+      "adx": 19.9,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 29 เทรนด์แข็ง",
-        "RSI 48"
+        "ADX 20 ไซด์เวย์",
+        "RSI 47"
       ],
-      "ai": {
-        "score": -0.45,
-        "label": "bearish",
-        "reason": "ทองถูกกดดัน ดอลลาร์แข็ง ETF ไหลออก เสี่ยงลงต่อ"
-      }
+      "ai": null
     }
   ]
 }
