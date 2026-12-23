@@ -1,88 +1,87 @@
 {
-  "updated_utc": "2026-12-23T08:41:45+00:00",
-  "updated_th": "23 ธ.ค. 2569, 15:41 น.",
+  "updated_utc": "2026-12-23T16:28:08+00:00",
+  "updated_th": "23 ธ.ค. 2569, 23:28 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
-      "signal": "LONG",
-      "confidence": 60,
-      "price": 47251.16,
-      "tp": 48612.32,
-      "sl": 46434.47,
-      "rsi": 57.3,
-      "adx": 30.8,
+      "signal": "NEUTRAL",
+      "confidence": 21,
+      "price": 46851.77,
+      "tp": null,
+      "sl": null,
+      "rsi": 51.2,
+      "adx": 24.7,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 31 เทรนด์แข็ง",
-        "RSI 57"
+        "ADX 25 เริ่มมีเทรนด์",
+        "RSI 51"
       ],
       "ai": {
-        "score": 0.35,
+        "score": 0.55,
         "label": "bullish",
-        "reason": "ข่าวบวกหนุนราคาพุ่งเหนือ 48,000 แต่มีมุมมองเสี่ยงย่อ"
+        "reason": "ทะลุ 48,000 หลังข่าว Anthropic ล้างชอร์ต 229 ล้าน"
       }
     },
     {
       "symbol": "ETH/USD",
-      "signal": "LONG",
-      "confidence": 40,
-      "price": 1519.95,
-      "tp": 1563.7,
-      "sl": 1493.7,
-      "rsi": 54.1,
-      "adx": 24.1,
+      "signal": "NEUTRAL",
+      "confidence": 16,
+      "price": 1502.86,
+      "tp": null,
+      "sl": null,
+      "rsi": 46.5,
+      "adx": 19.5,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 24 เริ่มมีเทรนด์",
-        "RSI 54"
+        "ADX 20 ไซด์เวย์",
+        "RSI 47"
       ],
       "ai": {
         "score": 0.1,
         "label": "neutral",
-        "reason": "ข่าวบวกระยะสั้นแต่ยังแกว่งตัวและมีคำเตือน downside"
+        "reason": "ฟื้นตัวแต่ปริมาณและ open interest ยังไม่หนุน"
       }
     },
     {
       "symbol": "USD/JPY",
-      "signal": "NEUTRAL",
-      "confidence": 24,
-      "price": 161.77,
-      "tp": null,
-      "sl": null,
-      "rsi": 59.4,
-      "adx": 17.3,
+      "signal": "LONG",
+      "confidence": 54,
+      "price": 161.93,
+      "tp": 162.14,
+      "sl": 161.8,
+      "rsi": 68.2,
+      "adx": 21.7,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 17 ไซด์เวย์",
-        "RSI 59"
+        "เทรนด์ใหญ่หนุน",
+        "ADX 22 เริ่มมีเทรนด์",
+        "RSI 68"
       ],
       "ai": {
-        "score": -0.15,
+        "score": 0.15,
         "label": "neutral",
-        "reason": "เยนแข็งจาก risk aversion แต่ยังติดแนว 160-162"
+        "reason": "เยนอ่อนแม้ BoJ ขึ้นดอกเบี้ย แต่เสี่ยงแทรกแซง"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 11,
-      "price": 3603.18,
+      "confidence": 44,
+      "price": 3583.77,
       "tp": null,
       "sl": null,
-      "rsi": 50.6,
-      "adx": 13.6,
+      "rsi": 42.8,
+      "adx": 17.7,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 14 ไซด์เวย์",
-        "RSI 51"
+        "ADX 18 ไซด์เวย์",
+        "RSI 43"
       ],
       "ai": {
-        "score": -0.2,
+        "score": -0.35,
         "label": "bearish",
-        "reason": "ทองถูกเทขายสองสัปดาห์ เสี่ยงปรับฐานลึกก่อน PCE"
+        "reason": "ขายต่อเนื่องสองสัปดาห์ ก่อนข้อมูล PCE"
       }
     }
   ]
