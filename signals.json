@@ -1,72 +1,89 @@
 {
-  "updated_utc": "2026-12-22T21:22:51+00:00",
-  "updated_th": "23 ธ.ค. 2569, 04:22 น.",
+  "updated_utc": "2026-12-23T02:04:59+00:00",
+  "updated_th": "23 ธ.ค. 2569, 09:04 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
-      "signal": "NEUTRAL",
-      "confidence": 27,
-      "price": 47467.9,
-      "tp": null,
-      "sl": null,
-      "rsi": 72.6,
-      "adx": 19.5,
+      "signal": "LONG",
+      "confidence": 76,
+      "price": 47124.22,
+      "tp": 48660.45,
+      "sl": 46202.48,
+      "rsi": 58.5,
+      "adx": 30.2,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 20 ไซด์เวย์",
-        "RSI 73"
+        "เทรนด์ใหญ่หนุน",
+        "ADX 30 เทรนด์แข็ง",
+        "RSI 59"
       ],
-      "ai": null
+      "ai": {
+        "score": 0.15,
+        "label": "neutral",
+        "reason": "ข่าวบวกปะทะคำเตือนร่วงต่ำกว่า 40,000"
+      }
     },
     {
       "symbol": "ETH/USD",
       "signal": "LONG",
-      "confidence": 30,
-      "price": 1532.05,
-      "tp": 1576.92,
-      "sl": 1505.13,
-      "rsi": 67.1,
-      "adx": 21.8,
+      "confidence": 69,
+      "price": 1520.35,
+      "tp": 1569.35,
+      "sl": 1490.95,
+      "rsi": 55.9,
+      "adx": 27.6,
       "reasons": [
-        "เทรนด์ขาลง",
+        "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 22 เริ่มมีเทรนด์",
-        "RSI 67"
+        "ADX 28 เทรนด์แข็ง",
+        "RSI 56"
       ],
-      "ai": null
+      "ai": {
+        "score": 0.1,
+        "label": "neutral",
+        "reason": "ข่าวคาดเดาและลบปะทะบวก ไม่ชัดเจน"
+      }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 6,
-      "price": 161.67,
+      "confidence": 18,
+      "price": 161.69,
       "tp": null,
       "sl": null,
-      "rsi": 51.7,
-      "adx": 20.0,
+      "rsi": 54.3,
+      "adx": 22.0,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 20 ไซด์เวย์",
-        "RSI 52"
+        "ADX 22 เริ่มมีเทรนด์",
+        "RSI 54"
       ],
-      "ai": null
+      "ai": {
+        "score": -0.1,
+        "label": "neutral",
+        "reason": "เยนแข็งจาก risk-off แต่ยังติดแนว 160"
+      }
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 17,
-      "price": 3599.49,
+      "confidence": 13,
+      "price": 3600.56,
       "tp": null,
       "sl": null,
-      "rsi": 47.2,
-      "adx": 19.9,
+      "rsi": 47.9,
+      "adx": 16.0,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 20 ไซด์เวย์",
-        "RSI 47"
+        "ADX 16 ไซด์เวย์",
+        "RSI 48"
       ],
-      "ai": null
+      "ai": {
+        "score": -0.2,
+        "label": "bearish",
+        "reason": "ข่าวselloffและแนวรับเสี่ยงหลุดต่อเนื่อง"
+      }
     }
   ]
 }
