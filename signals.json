@@ -1,86 +1,86 @@
 {
-  "updated_utc": "2026-12-23T21:52:51+00:00",
-  "updated_th": "24 ธ.ค. 2569, 04:52 น.",
+  "updated_utc": "2026-12-24T02:22:10+00:00",
+  "updated_th": "24 ธ.ค. 2569, 09:22 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 31,
-      "price": 46965.39,
+      "confidence": 29,
+      "price": 47239.77,
       "tp": null,
       "sl": null,
-      "rsi": 52.1,
-      "adx": 18.4,
+      "rsi": 57.1,
+      "adx": 14.9,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 18 ไซด์เวย์",
-        "RSI 52"
+        "ADX 15 ไซด์เวย์",
+        "RSI 57"
       ],
       "ai": {
-        "score": 0.45,
+        "score": 0.25,
         "label": "bullish",
-        "reason": "ข่าว Anthropic หนุนราคาทะลุ 48,000 ดอลลาร์"
+        "reason": "ข่าวดีด 10% หลัง liquidation และข่าว Anthropic หนุน"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
-      "confidence": 25,
-      "price": 1517.9,
+      "confidence": 42,
+      "price": 1534.29,
       "tp": null,
       "sl": null,
-      "rsi": 53.2,
-      "adx": 14.8,
+      "rsi": 61.4,
+      "adx": 17.0,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 15 ไซด์เวย์",
-        "RSI 53"
+        "ADX 17 ไซด์เวย์",
+        "RSI 61"
       ],
       "ai": {
-        "score": 0.3,
+        "score": 0.2,
         "label": "bullish",
-        "reason": "ETH บวกตามตลาด แต่ยังติดแนวต้าน 1,600"
+        "reason": "ETH บวกเกือบ 8% ในสัปดาห์ ข่าวเชิงบวก"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 31,
-      "price": 161.84,
+      "confidence": 16,
+      "price": 161.75,
       "tp": null,
       "sl": null,
-      "rsi": 55.6,
-      "adx": 18.6,
+      "rsi": 48.5,
+      "adx": 19.6,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 19 ไซด์เวย์",
-        "RSI 56"
+        "ADX 20 ไซด์เวย์",
+        "RSI 49"
       ],
       "ai": {
-        "score": -0.35,
+        "score": -0.15,
         "label": "bearish",
-        "reason": "เยนแข็งค่า เงินดอลลาร์อ่อนจาก risk aversion"
+        "reason": "เยนแข็งค่าจาก risk aversion และเสี่ยงแทรกแซง"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 4,
-      "price": 3624.73,
+      "confidence": 20,
+      "price": 3624.23,
       "tp": null,
       "sl": null,
-      "rsi": 61.0,
-      "adx": 15.3,
+      "rsi": 59.1,
+      "adx": 14.2,
       "reasons": [
-        "เทรนด์ขาลง",
-        "ADX 15 ไซด์เวย์",
-        "RSI 61"
+        "เทรนด์ขาขึ้น",
+        "ADX 14 ไซด์เวย์",
+        "RSI 59"
       ],
       "ai": {
-        "score": -0.4,
+        "score": -0.2,
         "label": "bearish",
-        "reason": "ทองคำเสี่ยงปรับลงต่อ กดดันจากดอลลาร์แข็ง"
+        "reason": "ดอลลาร์แข็ง กดทองคำเสี่ยงลงต่อ"
       }
     }
   ]
