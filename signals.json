@@ -1,63 +1,63 @@
 {
-  "updated_utc": "2026-12-24T22:43:02+00:00",
-  "updated_th": "25 ธ.ค. 2569, 05:43 น.",
+  "updated_utc": "2026-12-25T02:58:15+00:00",
+  "updated_th": "25 ธ.ค. 2569, 09:58 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "LONG",
-      "confidence": 65,
-      "price": 49053.68,
-      "tp": 50336.26,
-      "sl": 48284.13,
-      "rsi": 62.2,
-      "adx": 33.5,
+      "confidence": 86,
+      "price": 49406.76,
+      "tp": 50571.56,
+      "sl": 48707.88,
+      "rsi": 64.5,
+      "adx": 34.5,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 34 เทรนด์แข็ง",
-        "RSI 62"
+        "ADX 35 เทรนด์แข็ง",
+        "RSI 64"
       ],
       "ai": {
         "score": 0.1,
         "label": "neutral",
-        "reason": "ข่าวบวกและลบปะปน ไม่มีตัวขับเคลื่อนชัดเจน"
+        "reason": "ข่าวบวกและลบปะปน ราคายังแกว่งในกรอบ"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "LONG",
-      "confidence": 41,
-      "price": 1558.04,
-      "tp": 1600.67,
-      "sl": 1532.46,
-      "rsi": 54.4,
-      "adx": 24.4,
+      "confidence": 43,
+      "price": 1563.94,
+      "tp": 1601.77,
+      "sl": 1541.24,
+      "rsi": 56.1,
+      "adx": 22.1,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 24 เริ่มมีเทรนด์",
-        "RSI 54"
+        "ADX 22 เริ่มมีเทรนด์",
+        "RSI 56"
       ],
       "ai": {
         "score": 0.15,
         "label": "neutral",
-        "reason": "มีเป้าราคาขาขึ้นแต่ภาพรวมยังก้ำกึ่ง"
+        "reason": "มีข่าวบวกเรื่อง dominance แต่ยังไร้ทิศทางชัด"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 25,
-      "price": 161.95,
+      "confidence": 11,
+      "price": 161.92,
       "tp": null,
       "sl": null,
-      "rsi": 56.6,
-      "adx": 13.1,
+      "rsi": 52.4,
+      "adx": 13.0,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "ADX 13 ไซด์เวย์",
-        "RSI 57"
+        "RSI 52"
       ],
       "ai": {
         "score": -0.2,
@@ -68,21 +68,21 @@
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 11,
-      "price": 3636.67,
+      "confidence": 15,
+      "price": 3639.8,
       "tp": null,
       "sl": null,
-      "rsi": 53.5,
-      "adx": 19.2,
+      "rsi": 56.1,
+      "adx": 18.6,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "ADX 19 ไซด์เวย์",
-        "RSI 53"
+        "RSI 56"
       ],
       "ai": {
-        "score": 0.1,
+        "score": -0.1,
         "label": "neutral",
-        "reason": "ข่าวขัดแย้งกันระหว่างแนวโน้มขาลงและรับแนวรับ"
+        "reason": "ข่าวขาลงและโอกาสฟื้นตัวปะปนกัน"
       }
     }
   ]
