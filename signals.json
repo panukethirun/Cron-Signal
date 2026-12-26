@@ -1,86 +1,86 @@
 {
-  "updated_utc": "2026-12-26T09:41:39+00:00",
-  "updated_th": "26 ธ.ค. 2569, 16:41 น.",
+  "updated_utc": "2026-12-26T16:12:52+00:00",
+  "updated_th": "26 ธ.ค. 2569, 23:12 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 5,
-      "price": 49002.44,
+      "confidence": 19,
+      "price": 49377.74,
       "tp": null,
       "sl": null,
-      "rsi": 41.7,
-      "adx": 19.8,
+      "rsi": 50.6,
+      "adx": 13.4,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 20 ไซด์เวย์",
-        "RSI 42"
+        "ADX 13 ไซด์เวย์",
+        "RSI 51"
       ],
       "ai": {
         "score": 0.45,
         "label": "bullish",
-        "reason": "ข่าวคริสต์มาสแรลลี่และพาดหัวเชิงบวกหนุนราคา"
+        "reason": "ข่าวบวกหนุน ราคาพุ่งทะลุ 50,000 ในช่วงคริสต์มาส"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
-      "confidence": 5,
-      "price": 1565.48,
+      "confidence": 15,
+      "price": 1576.01,
       "tp": null,
       "sl": null,
-      "rsi": 44.6,
-      "adx": 16.4,
+      "rsi": 52.0,
+      "adx": 11.1,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 16 ไซด์เวย์",
-        "RSI 45"
+        "ADX 11 ไซด์เวย์",
+        "RSI 52"
       ],
       "ai": {
-        "score": 0.25,
+        "score": 0.3,
         "label": "bullish",
-        "reason": "ข่าวราคาขึ้นและคาดการณ์ฟื้นตัว แต่มีแรงขายจาก validator"
+        "reason": "ยอดExchangeลดลง หนุนการอัปเกรด มองบวก"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "NEUTRAL",
-      "confidence": 15,
+      "confidence": 19,
       "price": 161.98,
       "tp": null,
       "sl": null,
-      "rsi": 50.3,
-      "adx": 17.6,
+      "rsi": 50.1,
+      "adx": 11.3,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 18 ไซด์เวย์",
+        "ADX 11 ไซด์เวย์",
         "RSI 50"
       ],
       "ai": {
-        "score": 0.4,
+        "score": 0.35,
         "label": "bullish",
-        "reason": "เยนอ่อนแม้ BoJ ขึ้นดอกเบี้ย หนุนดอลลาร์"
+        "reason": "เยนอ่อนแม้BoJขึ้นดอกเบี้ย จับตา160"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 27,
-      "price": 3639.77,
+      "confidence": 22,
+      "price": 3639.7,
       "tp": null,
       "sl": null,
-      "rsi": 55.4,
-      "adx": 31.9,
+      "rsi": 54.1,
+      "adx": 44.6,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 32 เทรนด์แข็ง",
-        "RSI 55"
+        "ADX 45 เทรนด์แข็ง",
+        "RSI 54"
       ],
       "ai": {
-        "score": -0.35,
+        "score": -0.3,
         "label": "bearish",
-        "reason": "ขายต่อเนื่องสองสัปดาห์และดอลลาร์แข็งกดทอง"
+        "reason": "ขายต่อเนื่องสองสัปดาห์ เสี่ยงหลุด 3,600"
       }
     }
   ]
