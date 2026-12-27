@@ -1,67 +1,56 @@
 {
-  "updated_utc": "2026-12-26T20:44:53+00:00",
-  "updated_th": "27 ธ.ค. 2569, 03:44 น.",
+  "updated_utc": "2026-12-27T00:32:10+00:00",
+  "updated_th": "27 ธ.ค. 2569, 07:32 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 29,
-      "price": 49442.81,
+      "confidence": 6,
+      "price": 49427.11,
       "tp": null,
       "sl": null,
-      "rsi": 51.5,
-      "adx": 12.9,
+      "rsi": 51.6,
+      "adx": 10.9,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 13 ไซด์เวย์",
-        "RSI 51"
+        "ADX 11 ไซด์เวย์",
+        "RSI 52"
       ],
-      "ai": {
-        "score": 0.35,
-        "label": "bullish",
-        "reason": "ข่าวคริสต์มาสแรลลี่และข่าวบวกหนุนราคา"
-      }
+      "ai": null
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
-      "confidence": 25,
-      "price": 1580.25,
+      "confidence": 22,
+      "price": 1582.15,
       "tp": null,
       "sl": null,
-      "rsi": 54.6,
-      "adx": 11.1,
+      "rsi": 55.9,
+      "adx": 8.8,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 11 ไซด์เวย์",
-        "RSI 55"
+        "ADX 9 ไซด์เวย์",
+        "RSI 56"
       ],
-      "ai": {
-        "score": 0.15,
-        "label": "neutral",
-        "reason": "ข่าวบวกลบปะปน อุปทานพุ่งแต่คาดการณ์เชิงบวก"
-      }
+      "ai": null
     },
     {
       "symbol": "USD/JPY",
-      "signal": "NEUTRAL",
-      "confidence": 24,
-      "price": 161.96,
-      "tp": null,
-      "sl": null,
-      "rsi": 47.9,
-      "adx": 14.3,
+      "signal": "LONG",
+      "confidence": 45,
+      "price": 162.02,
+      "tp": 162.56,
+      "sl": 161.69,
+      "rsi": 52.2,
+      "adx": 20.2,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 14 ไซด์เวย์",
-        "RSI 48"
+        "เทรนด์ใหญ่หนุน",
+        "ADX 20 เริ่มมีเทรนด์",
+        "RSI 52"
       ],
-      "ai": {
-        "score": 0.3,
-        "label": "bullish",
-        "reason": "เงินเยนอ่อนค่าจากส่วนต่างดอกเบี้ยและเป้า 160"
-      }
+      "ai": null
     },
     {
       "symbol": "XAU/USD",
@@ -70,18 +59,14 @@
       "price": 3639.8,
       "tp": null,
       "sl": null,
-      "rsi": 55.7,
-      "adx": 49.3,
+      "rsi": 55.6,
+      "adx": 52.9,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 49 เทรนด์แข็ง",
+        "ADX 53 แรงมาก ระวังกลับตัว",
         "RSI 56"
       ],
-      "ai": {
-        "score": -0.25,
-        "label": "bearish",
-        "reason": "ขายต่อเนื่องสองสัปดาห์ เสี่ยงหลุดแนวรับ"
-      }
+      "ai": null
     }
   ]
 }
