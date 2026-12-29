@@ -1,89 +1,88 @@
 {
-  "updated_utc": "2026-12-28T16:14:56+00:00",
-  "updated_th": "28 ธ.ค. 2569, 23:14 น.",
+  "updated_utc": "2026-12-29T00:56:18+00:00",
+  "updated_th": "29 ธ.ค. 2569, 07:56 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 0,
-      "price": 48520.6,
+      "confidence": 11,
+      "price": 49010.77,
       "tp": null,
       "sl": null,
-      "rsi": 43.1,
-      "adx": 29.3,
+      "rsi": 57.1,
+      "adx": 20.0,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 29 เทรนด์แข็ง",
-        "RSI 43"
+        "ADX 20 ไซด์เวย์",
+        "RSI 57"
       ],
       "ai": {
-        "score": 0.1,
-        "label": "neutral",
-        "reason": "ข่าวบวกและลบปะปน ยังไม่ชัดทิศทางระยะสั้น"
+        "score": -0.35,
+        "label": "bearish",
+        "reason": "แฮก Coinbase กดดัน ราคาร่วง แม้ whale ซื้อเพิ่ม"
       }
     },
     {
       "symbol": "ETH/USD",
-      "signal": "SHORT",
-      "confidence": 44,
-      "price": 1540.59,
-      "tp": 1508.89,
-      "sl": 1559.61,
-      "rsi": 38.1,
-      "adx": 31.5,
+      "signal": "NEUTRAL",
+      "confidence": 14,
+      "price": 1572.07,
+      "tp": null,
+      "sl": null,
+      "rsi": 60.0,
+      "adx": 25.1,
       "reasons": [
         "เทรนด์ขาลง",
-        "สวนเทรนด์ใหญ่",
-        "ADX 31 เทรนด์แข็ง",
-        "RSI 38"
+        "ADX 25 เทรนด์แข็ง",
+        "RSI 60"
       ],
       "ai": {
-        "score": -0.2,
-        "label": "bearish",
-        "reason": "ค่าธรรมเนียมเชนลด 66% กดดันราคา ETH"
+        "score": -0.15,
+        "label": "neutral",
+        "reason": "BitMine หยุดซื้อ ข่าวผสม ขาดตัวขับเคลื่อนชัด"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "LONG",
-      "confidence": 68,
-      "price": 162.6,
-      "tp": 163.05,
-      "sl": 162.33,
-      "rsi": 59.2,
-      "adx": 34.9,
+      "confidence": 47,
+      "price": 162.62,
+      "tp": 162.98,
+      "sl": 162.39,
+      "rsi": 54.9,
+      "adx": 28.1,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 35 เทรนด์แข็ง",
-        "RSI 59"
+        "ADX 28 เทรนด์แข็ง",
+        "RSI 55"
       ],
       "ai": {
-        "score": 0.4,
+        "score": 0.45,
         "label": "bullish",
-        "reason": "เยนอ่อนสุดในรอบ 5 เดือน เงินดอลลาร์แข็งค่า"
+        "reason": "เยนอ่อนสุดรอบหลายเดือน แต่มองเสี่ยงแทรกแซง"
       }
     },
     {
       "symbol": "XAU/USD",
       "signal": "SHORT",
-      "confidence": 100,
-      "price": 3593.31,
-      "tp": 3566.2,
-      "sl": 3609.58,
-      "rsi": 39.3,
-      "adx": 45.2,
+      "confidence": 66,
+      "price": 3603.33,
+      "tp": 3578.79,
+      "sl": 3618.05,
+      "rsi": 50.3,
+      "adx": 39.4,
       "reasons": [
         "เทรนด์ขาลง",
         "เทรนด์ใหญ่หนุน",
-        "ADX 45 เทรนด์แข็ง",
-        "RSI 39"
+        "ADX 39 เทรนด์แข็ง",
+        "RSI 50"
       ],
       "ai": {
         "score": -0.4,
         "label": "bearish",
-        "reason": "ทองคำร่วงต่อเนื่อง หลังคาดเฟดขึ้นดอกเบี้ย"
+        "reason": "ขายต่อเนื่องสองสัปดาห์ ดอลลาร์แข็ง กดทอง"
       }
     }
   ]
