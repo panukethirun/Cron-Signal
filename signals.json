@@ -1,87 +1,89 @@
 {
-  "updated_utc": "2026-12-29T08:03:46+00:00",
-  "updated_th": "29 ธ.ค. 2569, 15:03 น.",
+  "updated_utc": "2026-12-29T16:27:52+00:00",
+  "updated_th": "29 ธ.ค. 2569, 23:27 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
-      "signal": "NEUTRAL",
-      "confidence": 24,
-      "price": 48522.25,
-      "tp": null,
-      "sl": null,
-      "rsi": 41.9,
-      "adx": 17.6,
+      "signal": "SHORT",
+      "confidence": 34,
+      "price": 48157.51,
+      "tp": 47264.31,
+      "sl": 48693.43,
+      "rsi": 37.3,
+      "adx": 24.4,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 18 ไซด์เวย์",
-        "RSI 42"
+        "สวนเทรนด์ใหญ่",
+        "ADX 24 เริ่มมีเทรนด์",
+        "RSI 37"
       ],
       "ai": {
-        "score": -0.35,
+        "score": -0.45,
         "label": "bearish",
-        "reason": "ข่าวแฮก Coinbase กดดัน ราคาร่วงและ損失หนัก"
+        "reason": "แฮก Coinbase และความตึงเครียดคิวบากดราคา เปิด interest สูงเสี่ยงผันผวน"
       }
     },
     {
       "symbol": "ETH/USD",
-      "signal": "NEUTRAL",
-      "confidence": 0,
-      "price": 1555.26,
-      "tp": null,
-      "sl": null,
-      "rsi": 44.5,
-      "adx": 24.6,
+      "signal": "SHORT",
+      "confidence": 33,
+      "price": 1543.25,
+      "tp": 1511.44,
+      "sl": 1562.33,
+      "rsi": 39.1,
+      "adx": 24.0,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 25 เริ่มมีเทรนด์",
-        "RSI 45"
+        "สวนเทรนด์ใหญ่",
+        "ADX 24 เริ่มมีเทรนด์",
+        "RSI 39"
       ],
       "ai": {
-        "score": -0.15,
-        "label": "neutral",
-        "reason": "BitMine หยุดซื้อ แต่มีเป้าราคาขาขึ้น"
+        "score": -0.3,
+        "label": "bearish",
+        "reason": "BitMine หยุดซื้อ ETH และราคาใกล้จุดเริ่มร่วง"
       }
     },
     {
       "symbol": "USD/JPY",
-      "signal": "LONG",
-      "confidence": 37,
-      "price": 162.68,
-      "tp": 162.99,
-      "sl": 162.49,
-      "rsi": 54.1,
-      "adx": 22.3,
+      "signal": "NEUTRAL",
+      "confidence": 12,
+      "price": 162.64,
+      "tp": null,
+      "sl": null,
+      "rsi": 48.5,
+      "adx": 15.0,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 22 เริ่มมีเทรนด์",
-        "RSI 54"
+        "ADX 15 ไซด์เวย์",
+        "RSI 49"
       ],
       "ai": {
-        "score": 0.45,
+        "score": 0.5,
         "label": "bullish",
-        "reason": "เยนอ่อนสุดรอบหลายเดือน ดอลลาร์แข็งจาก避险"
+        "reason": "เยนอ่อนสุดในรอบหลายเดือน ดอลลาร์แข็งจากความต้องการสินทรัพย์ปลอดภัย"
       }
     },
     {
       "symbol": "XAU/USD",
-      "signal": "NEUTRAL",
-      "confidence": 0,
-      "price": 3611.69,
-      "tp": null,
-      "sl": null,
-      "rsi": 54.9,
-      "adx": 27.9,
+      "signal": "SHORT",
+      "confidence": 69,
+      "price": 3562.7,
+      "tp": 3532.28,
+      "sl": 3580.95,
+      "rsi": 25.0,
+      "adx": 27.4,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 28 เทรนด์แข็ง",
-        "RSI 55"
+        "เทรนด์ใหญ่หนุน",
+        "ADX 27 เทรนด์แข็ง",
+        "RSI 25"
       ],
       "ai": {
         "score": -0.4,
         "label": "bearish",
-        "reason": "ดอลลาร์แข็ง กดทองคำ ยังอยู่ใต้แรงขาย"
+        "reason": "ดอลลาร์แข็งและแนวโน้มขาลงสองสัปดาห์กดทองคำ"
       }
     }
   ]
