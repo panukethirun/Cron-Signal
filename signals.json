@@ -1,73 +1,89 @@
 {
-  "updated_utc": "2027-01-01T12:30:59+00:00",
-  "updated_th": "1 ม.ค. 2570, 19:30 น.",
+  "updated_utc": "2027-01-01T20:46:36+00:00",
+  "updated_th": "2 ม.ค. 2570, 03:46 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
-      "signal": "NEUTRAL",
-      "confidence": 5,
-      "price": 49416.04,
-      "tp": null,
-      "sl": null,
-      "rsi": 46.5,
-      "adx": 17.0,
+      "signal": "SHORT",
+      "confidence": 28,
+      "price": 48921.09,
+      "tp": 48167.41,
+      "sl": 49373.3,
+      "rsi": 39.3,
+      "adx": 20.4,
       "reasons": [
         "เทรนด์ขาลง",
-        "ADX 17 ไซด์เวย์",
-        "RSI 46"
+        "สวนเทรนด์ใหญ่",
+        "ADX 20 เริ่มมีเทรนด์",
+        "RSI 39"
       ],
-      "ai": null
+      "ai": {
+        "score": 0.1,
+        "label": "neutral",
+        "reason": "ข่าวคาดการณ์ระยะยาว ไม่มีตัวขับเคลื่อนทันที"
+      }
     },
     {
       "symbol": "ETH/USD",
-      "signal": "LONG",
-      "confidence": 58,
-      "price": 1614.29,
-      "tp": 1641.73,
-      "sl": 1597.83,
-      "rsi": 56.0,
-      "adx": 23.2,
+      "signal": "NEUTRAL",
+      "confidence": 44,
+      "price": 1607.41,
+      "tp": null,
+      "sl": null,
+      "rsi": 49.1,
+      "adx": 19.8,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "เทรนด์ใหญ่หนุน",
-        "ADX 23 เริ่มมีเทรนด์",
-        "RSI 56"
+        "ADX 20 ไซด์เวย์",
+        "RSI 49"
       ],
-      "ai": null
+      "ai": {
+        "score": -0.1,
+        "label": "neutral",
+        "reason": "ข่าวผสม ทั้งเป้าขาขึ้นและ ETF ไหลออก"
+      }
     },
     {
       "symbol": "USD/JPY",
       "signal": "LONG",
       "confidence": 44,
-      "price": 163.0,
-      "tp": 163.4,
-      "sl": 162.76,
-      "rsi": 66.2,
-      "adx": 47.4,
+      "price": 162.98,
+      "tp": 163.31,
+      "sl": 162.77,
+      "rsi": 63.1,
+      "adx": 47.1,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
         "ADX 47 เทรนด์แข็ง",
-        "RSI 66"
+        "RSI 63"
       ],
-      "ai": null
+      "ai": {
+        "score": 0.2,
+        "label": "neutral",
+        "reason": "ดอลลาร์แข็งจาก Fed แต่เสี่ยงแทรกแซงเยน"
+      }
     },
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 28,
-      "price": 3575.87,
+      "confidence": 30,
+      "price": 3575.96,
       "tp": null,
       "sl": null,
-      "rsi": 57.0,
-      "adx": 33.9,
+      "rsi": 56.0,
+      "adx": 35.8,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 34 เทรนด์แข็ง",
-        "RSI 57"
+        "ADX 36 เทรนด์แข็ง",
+        "RSI 56"
       ],
-      "ai": null
+      "ai": {
+        "score": -0.3,
+        "label": "bearish",
+        "reason": "พาดหัวส่วนใหญ่ชี้แนวโน้มย่อตัวต่อเนื่อง"
+      }
     }
   ]
 }
