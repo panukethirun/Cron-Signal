@@ -1,88 +1,87 @@
 {
-  "updated_utc": "2026-12-31T22:35:40+00:00",
-  "updated_th": "1 ม.ค. 2570, 05:35 น.",
+  "updated_utc": "2027-01-01T03:42:24+00:00",
+  "updated_th": "1 ม.ค. 2570, 10:42 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "NEUTRAL",
-      "confidence": 0,
-      "price": 49580.37,
+      "confidence": 7,
+      "price": 49284.11,
       "tp": null,
       "sl": null,
-      "rsi": 45.3,
-      "adx": 32.5,
+      "rsi": 42.0,
+      "adx": 26.6,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 33 เทรนด์แข็ง",
-        "RSI 45"
+        "ADX 27 เทรนด์แข็ง",
+        "RSI 42"
       ],
       "ai": {
-        "score": 0.15,
-        "label": "neutral",
-        "reason": "ข่าวคาดการณ์ระยะยาวผสมกับคำเตือนหนี้ Strategy"
+        "score": -0.25,
+        "label": "bearish",
+        "reason": "ข่าวบอนด์ทรุดกดบิตคอยน์ แม้มีคำทำนายบวกแต่ระยะยาว"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "NEUTRAL",
-      "confidence": 24,
-      "price": 1606.21,
+      "confidence": 19,
+      "price": 1593.18,
       "tp": null,
       "sl": null,
-      "rsi": 50.0,
-      "adx": 28.6,
+      "rsi": 45.2,
+      "adx": 22.4,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 29 เทรนด์แข็ง",
-        "RSI 50"
+        "ADX 22 เริ่มมีเทรนด์",
+        "RSI 45"
       ],
       "ai": {
         "score": 0.1,
         "label": "neutral",
-        "reason": "ข่าวผสม ทั้ง inflow และแรงขายทำกำไร"
+        "reason": "ข่าวบวกลบปนกัน มีแรงซื้อ ETF แต่มีขายทำกำไร"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "LONG",
-      "confidence": 58,
-      "price": 162.95,
-      "tp": 163.28,
-      "sl": 162.75,
-      "rsi": 73.0,
-      "adx": 34.8,
+      "confidence": 57,
+      "price": 163.01,
+      "tp": 163.35,
+      "sl": 162.8,
+      "rsi": 74.7,
+      "adx": 34.1,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 35 เทรนด์แข็ง",
-        "RSI 73"
+        "ADX 34 เทรนด์แข็ง",
+        "RSI 75"
       ],
       "ai": {
         "score": 0.2,
-        "label": "neutral",
-        "reason": "ดอลลาร์แข็งจาก Fed แต่เยนเสี่ยงแทรกแซง"
+        "label": "bullish",
+        "reason": "ดอลลาร์แข็งค่า เฟดส่งสัญญาณขึ้นดอกเบี้ยต่อ"
       }
     },
     {
       "symbol": "XAU/USD",
-      "signal": "LONG",
-      "confidence": 41,
-      "price": 3577.7,
-      "tp": 3611.83,
-      "sl": 3557.22,
-      "rsi": 58.2,
-      "adx": 29.3,
+      "signal": "NEUTRAL",
+      "confidence": 25,
+      "price": 3575.96,
+      "tp": null,
+      "sl": null,
+      "rsi": 57.2,
+      "adx": 30.6,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "สวนเทรนด์ใหญ่",
-        "ADX 29 เทรนด์แข็ง",
-        "RSI 58"
+        "ADX 31 เทรนด์แข็ง",
+        "RSI 57"
       ],
       "ai": {
         "score": -0.2,
         "label": "bearish",
-        "reason": "แนวโน้มขาลงและแรงขายทำกำไรก่อน FOMC"
+        "reason": "แนวโน้มขาลงและแรงขายทำกำไรก่อนMinutes เฟด"
       }
     }
   ]
