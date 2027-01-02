@@ -1,67 +1,67 @@
 {
-  "updated_utc": "2027-01-02T01:54:26+00:00",
-  "updated_th": "2 ม.ค. 2570, 08:54 น.",
+  "updated_utc": "2027-01-02T08:58:53+00:00",
+  "updated_th": "2 ม.ค. 2570, 15:58 น.",
   "timeframe": "1H",
   "signals": [
     {
       "symbol": "BTC/USD",
       "signal": "SHORT",
-      "confidence": 49,
-      "price": 47178.9,
-      "tp": 45997.38,
-      "sl": 47887.81,
-      "rsi": 26.5,
-      "adx": 35.3,
+      "confidence": 100,
+      "price": 46955.35,
+      "tp": 45955.64,
+      "sl": 47555.18,
+      "rsi": 29.7,
+      "adx": 49.3,
       "reasons": [
         "เทรนด์ขาลง",
-        "สวนเทรนด์ใหญ่",
-        "ADX 35 เทรนด์แข็ง",
-        "RSI 26"
+        "เทรนด์ใหญ่หนุน",
+        "ADX 49 เทรนด์แข็ง",
+        "RSI 30"
       ],
       "ai": {
-        "score": 0.1,
-        "label": "neutral",
-        "reason": "ข่าวคาดการณ์ระยะยาว ไม่มีตัวขับเคลื่อนราคาระยะสั้น"
+        "score": -0.55,
+        "label": "bearish",
+        "reason": "ข่าวโจมตีอิหร่านกด BTC ร่วง 4%"
       }
     },
     {
       "symbol": "ETH/USD",
       "signal": "SHORT",
-      "confidence": 39,
-      "price": 1548.46,
-      "tp": 1507.68,
-      "sl": 1572.93,
-      "rsi": 32.2,
-      "adx": 27.8,
+      "confidence": 56,
+      "price": 1523.82,
+      "tp": 1487.38,
+      "sl": 1545.69,
+      "rsi": 26.6,
+      "adx": 40.6,
       "reasons": [
         "เทรนด์ขาลง",
         "สวนเทรนด์ใหญ่",
-        "ADX 28 เทรนด์แข็ง",
-        "RSI 32"
+        "ADX 41 เทรนด์แข็ง",
+        "RSI 27"
       ],
       "ai": {
-        "score": -0.1,
-        "label": "neutral",
-        "reason": "ข่าวคาดการณ์และกระแส ETF ไหลออก แต่ยังไม่มีทิศทางชัด"
+        "score": -0.2,
+        "label": "bearish",
+        "reason": "ETF ไหลออก 1.8 พันล้าน ราคาอ่อนแอ"
       }
     },
     {
       "symbol": "USD/JPY",
       "signal": "LONG",
-      "confidence": 44,
-      "price": 162.99,
-      "tp": 163.5,
-      "sl": 162.69,
-      "rsi": 56.6,
-      "adx": 47.9,
+      "confidence": 67,
+      "price": 162.98,
+      "tp": 163.39,
+      "sl": 162.73,
+      "rsi": 55.4,
+      "adx": 44.2,
       "reasons": [
         "เทรนด์ขาขึ้น",
         "เทรนด์ใหญ่หนุน",
-        "ADX 48 เทรนด์แข็ง",
-        "RSI 57"
+        "ADX 44 เทรนด์แข็ง",
+        "RSI 55"
       ],
       "ai": {
-        "score": -0.25,
+        "score": -0.35,
         "label": "bearish",
         "reason": "เยนแข็งค่าจาก risk aversion และความเสี่ยงแทรกแซง"
       }
@@ -69,21 +69,21 @@
     {
       "symbol": "XAU/USD",
       "signal": "NEUTRAL",
-      "confidence": 29,
-      "price": 3576.15,
+      "confidence": 19,
+      "price": 3575.97,
       "tp": null,
       "sl": null,
-      "rsi": 56.5,
-      "adx": 35.0,
+      "rsi": 54.9,
+      "adx": 33.7,
       "reasons": [
         "เทรนด์ขาขึ้น",
-        "ADX 35 เทรนด์แข็ง",
-        "RSI 56"
+        "ADX 34 เทรนด์แข็ง",
+        "RSI 55"
       ],
       "ai": {
         "score": -0.3,
         "label": "bearish",
-        "reason": "ทองคำถูกกดจาก MA200 และแนวโน้มขายต่อเนื่อง"
+        "reason": "ทองคำถูกกดจาก MA200 และแนวโน้มขาลง"
       }
     }
   ]
